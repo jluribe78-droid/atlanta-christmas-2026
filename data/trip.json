@@ -1,0 +1,4786 @@
+{
+  "version": "2026-12-13",
+  "recoveredOn": "2026-12-15",
+  "sourceNode": "c069599d-cdeb-45d8-8969-fac8b7d9caf6",
+  "sections": [
+    "Overview & map",
+    "Daily itinerary",
+    "Attractions & places",
+    "Restaurants & menus",
+    "Transportation",
+    "Budget & payments",
+    "Nightlife & holiday activities",
+    "Checklist"
+  ],
+  "days": [
+    {
+      "date": "Fri · Dec 25",
+      "title": "Arrival, Aquarium & SkyView",
+      "food": 120,
+      "stops": [
+        [
+          "5:30 AM",
+          "Frontier FLL → ATL departure"
+        ],
+        [
+          "7:36 AM",
+          "Arrive ATL; reserved Uber to hotel"
+        ],
+        [
+          "Morning",
+          "Luggage drop and breakfast"
+        ],
+        [
+          "12–3:30 PM",
+          "Georgia Aquarium"
+        ],
+        [
+          "Afternoon",
+          "Centennial Olympic Park"
+        ],
+        [
+          "Dinner",
+          "Downtown"
+        ],
+        [
+          "~7:30 PM",
+          "SkyView Atlanta"
+        ],
+        [
+          "Evening",
+          "Return to hotel"
+        ]
+      ],
+      "note": "Aquarium Christmas hours reported as noon–6 PM; confirm the date-specific official schedule. Christmas restaurant hours unverified."
+    },
+    {
+      "date": "Sat · Dec 26",
+      "title": "Coca-Cola, Civil Rights & Atlantic Station",
+      "food": 130,
+      "stops": [
+        [
+          "Morning",
+          "Hotel breakfast"
+        ],
+        [
+          "10 AM–noon",
+          "World of Coca-Cola"
+        ],
+        [
+          "Noon",
+          "Lunch"
+        ],
+        [
+          "1:15–3:45 PM",
+          "National Center for Civil and Human Rights"
+        ],
+        [
+          "4–5 PM",
+          "Travel to Atlantic Station"
+        ],
+        [
+          "5–8:30 PM",
+          "Dinner, shopping, holiday atmosphere, optional ice skating"
+        ],
+        [
+          "Evening",
+          "Return to hotel"
+        ]
+      ],
+      "note": "Verify skating availability and Civil Rights Center holiday hours."
+    },
+    {
+      "date": "Sun · Dec 27",
+      "title": "Six Flags Holiday in the Park",
+      "food": 140,
+      "stops": [
+        [
+          "Morning",
+          "Hotel breakfast"
+        ],
+        [
+          "11:30 AM",
+          "Lunch before park"
+        ],
+        [
+          "~12:45 PM",
+          "Rideshare to Six Flags"
+        ],
+        [
+          "2 PM",
+          "Planned park entry"
+        ],
+        [
+          "Afternoon",
+          "Available thrill rides and holiday entertainment"
+        ],
+        [
+          "5:30 PM",
+          "Advertised holiday tree lighting"
+        ],
+        [
+          "6–8 PM",
+          "Holiday lights, shows and treats"
+        ],
+        [
+          "After 8 PM",
+          "Return to hotel"
+        ]
+      ],
+      "note": "2–8 PM is the existing plan, not a verified December 27 operating schedule."
+    },
+    {
+      "date": "Mon · Dec 28",
+      "title": "Zoo, Ponce, BeltLine & Skyline Park",
+      "food": 135,
+      "stops": [
+        [
+          "Morning",
+          "Hotel breakfast"
+        ],
+        [
+          "10 AM–12:45 PM",
+          "Zoo Atlanta"
+        ],
+        [
+          "1:30–3 PM",
+          "Ponce City Market lunch and shopping"
+        ],
+        [
+          "3–5 PM",
+          "BeltLine Eastside Trail"
+        ],
+        [
+          "5–6:30 PM",
+          "Dinner or dessert"
+        ],
+        [
+          "6:30–8 PM",
+          "Skyline Park"
+        ],
+        [
+          "Evening",
+          "Return to hotel"
+        ]
+      ],
+      "note": "Skyline Park publishes regular Monday hours 3–10 PM; holiday exceptions and weather remain to verify."
+    },
+    {
+      "date": "Tue · Dec 29",
+      "title": "Fernbank & Return",
+      "food": 110,
+      "stops": [
+        [
+          "Morning",
+          "Breakfast, checkout and luggage storage"
+        ],
+        [
+          "~9:15 AM",
+          "Rideshare to Fernbank"
+        ],
+        [
+          "10 AM–1 PM",
+          "Fernbank Museum"
+        ],
+        [
+          "Afternoon",
+          "Lunch and hotel luggage pickup"
+        ],
+        [
+          "~5:30 PM",
+          "Leave for ATL airport"
+        ],
+        [
+          "8:43 PM",
+          "Frontier ATL → FLL departure"
+        ],
+        [
+          "10:45 PM",
+          "Arrive FLL"
+        ],
+        [
+          "Late evening",
+          "Return to Doral"
+        ]
+      ],
+      "note": "Fernbank's published December 26–30 extended hours cover this visit."
+    }
+  ],
+  "attractions": [
+    [
+      "Georgia Aquarium",
+      "Fri · 12–3:30 PM",
+      "CityPASS",
+      "225 Baker St NW, Atlanta, GA",
+      "https://www.georgiaaquarium.org/"
+    ],
+    [
+      "Centennial Olympic Park",
+      "Fri · Afternoon",
+      "Free",
+      "265 Park Ave W NW, Atlanta, GA",
+      "https://www.gwcca.org/centennial-olympic-park"
+    ],
+    [
+      "SkyView Atlanta",
+      "Fri · ~7:30 PM",
+      "$55.53 planned",
+      "168 Luckie St NW, Atlanta, GA",
+      "https://www.skyviewatlanta.com/"
+    ],
+    [
+      "World of Coca-Cola",
+      "Sat · 10 AM–noon",
+      "CityPASS",
+      "121 Baker St NW, Atlanta, GA",
+      "https://www.worldofcoca-cola.com/"
+    ],
+    [
+      "National Center for Civil and Human Rights",
+      "Sat · 1:15–3:45 PM",
+      "CityPASS",
+      "100 Ivan Allen Jr Blvd NW, Atlanta, GA",
+      "https://www.civilandhumanrights.org/"
+    ],
+    [
+      "Atlantic Station",
+      "Sat · 5–8:30 PM",
+      "Free to explore",
+      "1380 Atlantic Dr NW, Atlanta, GA",
+      "https://atlanticstation.com/"
+    ],
+    [
+      "Atlantic Station ice skating",
+      "Sat · Optional",
+      "Price TBD",
+      "Atlantic Station, Atlanta, GA",
+      "https://atlanticstation.com/"
+    ],
+    [
+      "Six Flags Over Georgia",
+      "Sun · 2–8 PM planned",
+      "$118.89 planned",
+      "275 Riverside Pkwy, Austell, GA",
+      "https://www.sixflags.com/overgeorgia/events/holiday-in-the-park"
+    ],
+    [
+      "Zoo Atlanta",
+      "Mon · 10 AM–12:45 PM",
+      "CityPASS",
+      "800 Cherokee Ave SE, Atlanta, GA",
+      "https://zooatlanta.org/"
+    ],
+    [
+      "Ponce City Market",
+      "Mon · 1:30–3 PM",
+      "Free entry",
+      "675 Ponce De Leon Ave NE, Atlanta, GA",
+      "https://poncecitymarket.com/"
+    ],
+    [
+      "Atlanta BeltLine Eastside Trail",
+      "Mon · 3–5 PM",
+      "Free",
+      "Atlanta BeltLine Eastside Trail, Atlanta, GA",
+      "https://beltline.org/"
+    ],
+    [
+      "Skyline Park",
+      "Mon · 6:30–8 PM",
+      "$65.34 planned",
+      "675 Ponce De Leon Ave NE, Atlanta, GA",
+      "https://poncecitymarket.com/directory/skyline-park/"
+    ],
+    [
+      "Krog Street Market",
+      "Mon · Optional",
+      "Free entry",
+      "99 Krog St NE, Atlanta, GA",
+      "https://krogstreetmarket.com/"
+    ],
+    [
+      "Fernbank Museum",
+      "Tue · 10 AM–1 PM",
+      "CityPASS",
+      "767 Clifton Rd NE, Atlanta, GA",
+      "https://fernbankmuseum.org/visit/plan-your-visit"
+    ],
+    [
+      "College Football Hall of Fame",
+      "Excluded",
+      "Alternative",
+      "250 Marietta St NW, Atlanta, GA",
+      "https://www.cfbhall.com/"
+    ]
+  ],
+  "foodRaw": [
+    [
+      "Friday · Downtown",
+      [
+        [
+          "Breakfast",
+          "Atlanta Breakfast Club|75–110|Southern breakfast, chicken and waffles|R",
+          "Waffle House|35–55|Waffles, hash browns, diner breakfast|R",
+          "Breakfast on Luckie|40–65|Breakfast café|",
+          "Eggslut|40–60|Egg sandwiches; verify location|U"
+        ],
+        [
+          "Lunch / dinner",
+          "Big Dave's Cheesesteaks|45–65|Cheesesteaks and egg rolls|R",
+          "The Food Shoppe|45–70|Cajun and Creole comfort food|R",
+          "Rock's Chicken & Fries|35–50|Chicken and fries; verify|U",
+          "Dos Bocas|65–100|Cajun and Tex-Mex|",
+          "Park27 Korean BBQ|100–160|Korean barbecue; verify|U",
+          "Johnny Rockets|50–75|Burgers and shakes|",
+          "Shake Shack|50–75|Burgers and fries; verify|U",
+          "Baja Fresh|35–55|Burritos and bowls; verify|U",
+          "Margaritaville|70–110|American casual; verify|U",
+          "Park Bar|60–90|Pub food|",
+          "CTR Food Works|45–75|Food-hall candidate; verify|U"
+        ],
+        [
+          "Dessert / coffee",
+          "The Yard Milkshake Bar|70–100|Elaborate milkshakes; verify|U",
+          "Sub Zero Nitrogen Ice Cream|25–40|Nitrogen ice cream; verify|U",
+          "Omni hotel café|15–28|Coffee and pastries; verify|U"
+        ]
+      ]
+    ],
+    [
+      "Saturday · Atlantic Station",
+      [
+        [
+          "Meals",
+          "The Varsity|35–55|Chili dogs, Frosted Orange; North Avenue detour|R",
+          "Angry Crab Shack|100–190|Seafood boil; verify|U",
+          "Gyu-Kaku|100–160|Japanese barbecue|",
+          "Azotea Cantina|65–100|Mexican|",
+          "HOBNOB|65–100|Southern tavern food|",
+          "Yard House|70–110|American grill|",
+          "BGR|50–70|Burgers|",
+          "Ikara|100–180|Indian; verify|U",
+          "Pho 24|45–70|Vietnamese pho|R",
+          "SriThai|55–85|Thai and Japanese|",
+          "Salata|45–65|Salads and wraps|",
+          "Poké Bar|45–70|Poke bowls|",
+          "Atlantic Grill|60–95|American grill|",
+          "17th & State|65–110|American; verify|U",
+          "Rosé Bistro|65–110|Bistro|",
+          "California Pizza Kitchen|55–90|Pizza and pasta|",
+          "Subway|30–55|Sandwiches|",
+          "Lazy Llama|45–75|Crepes and bagels|",
+          "Paris Bistro|50–85|French; verify|U",
+          "Rising Roll|40–65|Sandwiches; verify|U",
+          "NaanStop|40–65|Indian wraps; verify|U",
+          "Toscano|65–105|Italian; verify|U",
+          "Allora|75–120|Italian; verify|U"
+        ],
+        [
+          "Coffee / sweets",
+          "Yonutz|25–45|Donuts and ice cream|R",
+          "Kilwins|20–40|Chocolate and ice cream|R",
+          "illy|18–30|Espresso|",
+          "Lavazza at Regal|16–30|Coffee|",
+          "Starbucks in Target|18–32|Coffee|",
+          "B-Fresh|24–40|Smoothies|",
+          "Munster Cookies|15–30|Cookies; verify|U",
+          "IT'SUGAR|10–30|Candy|",
+          "Playa Bowls|30–55|Açaí bowls; verify|U"
+        ]
+      ]
+    ],
+    [
+      "Sunday · Six Flags / Austell",
+      [
+        [
+          "Park meals",
+          "Johnny Rockets|55–85|Burgers|",
+          "Panda Express|50–75|Rice and noodles|",
+          "JB's Sports Bar & Grille|60–95|American grill|",
+          "Dee Jay's Diner|50–85|Diner meals|",
+          "Macho Nacho|45–75|Nachos|",
+          "Daddy O's BBQ|55–90|Barbecue; verify|U",
+          "Firehouse BBQ|55–90|Barbecue|",
+          "Georgia Sandwich Company|45–75|Sandwiches|R"
+        ],
+        [
+          "Holiday treats",
+          "Gingerbread Cookie Bliss Shake|10–18|Seasonal shake; single serving|R",
+          "Cranberry Bliss Turkey Melt|60–88|Seasonal turkey sandwiches|R",
+          "Cajun Smoked Turkey|55–90|Seasonal barbecue|",
+          "Holiday s'mores|15–35|Seasonal treats|R",
+          "Hot chocolate|15–30|Hot cocoa|",
+          "Funnel cakes and churros|15–40|Sweet treats|",
+          "Peach Blueberry Cobbler|15–35|Seasonal dessert|",
+          "North Pole Brownie Crunch|15–35|Seasonal dessert|"
+        ],
+        [
+          "Austell detours",
+          "Wallace Barbecue|50–85|Southern barbecue|R",
+          "Taqueria Margarita|45–75|Mexican|",
+          "South Cobb Diner|50–85|Southern diner|"
+        ]
+      ]
+    ],
+    [
+      "Monday · Zoo / Ponce / BeltLine",
+      [
+        [
+          "Zoo / Grant Park",
+          "Grindhouse Killer Burgers|45–65|Burgers|R",
+          "Ria's Bluebird|55–85|Southern brunch|R",
+          "Six Feet Under|65–100|Seafood|",
+          "Slutty Vegan|55–75|Plant-based burgers; verify|U",
+          "Grecian Gyro|40–55|Greek wraps|R",
+          "Daddy D'z BBQ Joynt|50–80|Barbecue; verify|U",
+          "Mix'd Up Burgers|45–65|Burgers; verify|U",
+          "Zoo Nourish Café|45–70|Zoo sandwiches|",
+          "Willie B.'s Pizza|40–65|Zoo pizza|",
+          "Go Dogs Food Truck|35–55|Hot dogs; verify|U",
+          "The COOP Food Truck|40–65|Chicken; verify|U",
+          "Sips|15–30|Drinks|",
+          "Fro-Zen|15–30|Frozen treats|",
+          "Ben & Jerry's|20–35|Ice cream|"
+        ],
+        [
+          "Ponce meals",
+          "H&F Burger|55–85|Burgers|R",
+          "Botiwalla|45–65|Indian street-food rolls and grilled meats|R",
+          "El Super Pan|45–75|Puerto Rican sandwiches|R",
+          "Hop's Chicken|45–70|Fried chicken|",
+          "Terminal 26|55–90|Thai; verify|U",
+          "NoriFish|65–110|Sushi|",
+          "Nine Mile Station|90–150|Rooftop American dining|",
+          "Bibi|50–75|Persian; verify|U",
+          "Okiboru|55–80|Ramen; verify|U",
+          "Umbrella Bar|45–70|Korean street food|",
+          "Minero|50–80|Mexican; verify|U",
+          "Jia|55–85|Sichuan|",
+          "Boom Boom Bao|45–70|Bao; verify|U",
+          "Vietvana|45–75|Vietnamese; verify|U",
+          "Lime Tiger|45–75|Thai; verify|U",
+          "Bellina Alimentari|65–105|Italian|",
+          "Pancake Social|55–85|Brunch|",
+          "LaRayia's Bodega|45–75|Plant-based café; verify|U",
+          "Sweetgreen|45–70|Salads; verify|U",
+          "Atrium|90–150|Bistro|",
+          "City Winery|85–145|Dining and entertainment|",
+          "Pizza Jeans|50–85|Pizza; verify|U",
+          "Necessary Purveyor|50–85|Sandwiches; verify|U"
+        ],
+        [
+          "Coffee / sweets",
+          "Dancing Goats|16–28|Coffee|R",
+          "Spiller Park|18–30|Espresso|R",
+          "Recuerdos Café|20–32|Coffee detour|",
+          "Five Daughters Bakery|20–35|Donuts|R",
+          "King of Pops|16–28|Ice pops|R",
+          "Honeysuckle Gelato|22–32|Gelato|R",
+          "Saint Germain|20–40|Pastries|",
+          "Van Leeuwen|25–40|Ice cream; verify|U",
+          "Uwu|20–40|Sweets; verify|U",
+          "Cake Culture|20–40|Cakes; verify|U",
+          "Collier Candy|10–30|Candy; verify|U"
+        ],
+        [
+          "BeltLine / Krog detours",
+          "Fred's Meat & Bread|55–80|Cheesesteaks|R",
+          "Gu's Dumplings|45–70|Dumplings|R",
+          "Yalla|45–65|Middle Eastern; verify|U",
+          "Jai Ho|50–85|Indian; verify|U",
+          "Pho Nam|45–70|Pho; verify|U",
+          "Makimono|50–80|Sushi; verify|U",
+          "Recess|45–70|Bowls; verify|U",
+          "Varuni Napoli|55–85|Pizza; verify|U",
+          "Ticonderoga Club|80–130|Tavern; verify|U",
+          "Rina|55–85|Israeli food detour|",
+          "Rreal Tacos|50–85|Tacos detour|"
+        ],
+        [
+          "Burger / local / seafood detours",
+          "Cook Out|30–45|Burgers; metro detour|R",
+          "NFA Burger|50–70|Smashburgers; Dunwoody detour|R",
+          "Whataburger|45–65|Burgers; metro detour|",
+          "Burger Crush|45–70|Burgers; verify|U",
+          "Smiley's Burger Club|45–70|Burgers; verify|U",
+          "LOL Burger Bar|45–70|Burgers; verify|U",
+          "Mary Mac's Tea Room|75–115|Southern food|R",
+          "The Juicy Crab|80–150|Seafood boil detour|",
+          "Cap't Loui|80–150|Seafood boil detour|",
+          "Steamhouse Lounge|70–120|Seafood detour|"
+        ]
+      ]
+    ],
+    [
+      "Tuesday · Fernbank / airport",
+      [
+        [
+          "Museum / airport",
+          "Fernbank Bean Sprouts Café|40–65|Museum café|",
+          "Grindhouse Airport|55–85|Burgers; verify concourse|R",
+          "Chick-fil-A Airport|35–50|Chicken; verify concourse|",
+          "Panda Express Airport|35–55|Rice and noodles; verify concourse|",
+          "Subway Airport|30–55|Subs; verify concourse|",
+          "Starbucks Airport|18–35|Coffee; verify concourse|",
+          "Dunkin' Airport|15–30|Coffee and donuts; verify concourse|"
+        ]
+      ]
+    ],
+    [
+      "Additional chains",
+      [
+        [
+          "Fast food / casual",
+          "McDonald's|25–45|Burgers|",
+          "Burger King|30–45|Burgers|",
+          "Wendy's|25–45|Burgers|",
+          "Chick-fil-A|35–50|Chicken; closed Sunday|",
+          "Popeyes|35–55|Chicken|",
+          "Taco Bell|25–40|Mexican|",
+          "Chipotle|40–60|Bowls|",
+          "Zaxby's|35–55|Chicken|",
+          "Moe's Southwest Grill|35–55|Mexican|",
+          "Five Guys|55–85|Burgers|",
+          "Checkers|25–45|Burgers|",
+          "Krystal|25–40|Sliders|",
+          "Dairy Queen|30–50|Ice cream|",
+          "Culver's|40–60|Burgers|",
+          "Hardee's|35–55|Burgers|",
+          "Sonic|30–50|Burgers|",
+          "Freddy's|40–60|Steakburgers|",
+          "Raising Cane's|40–60|Chicken|",
+          "Bojangles|35–55|Chicken|",
+          "KFC|35–55|Chicken|",
+          "Church's Texas Chicken|35–55|Chicken|",
+          "Qdoba|40–60|Mexican|",
+          "CAVA|45–65|Mediterranean|",
+          "Willy's Mexicana Grill|35–55|Mexican|",
+          "Gusto!|45–60|Bowls|",
+          "Jersey Mike's|40–65|Subs|",
+          "Jimmy John's|35–55|Sandwiches|",
+          "Firehouse Subs|40–60|Subs|",
+          "Potbelly|40–65|Sandwiches|",
+          "Panera Bread|45–70|Bakery café|",
+          "Dunkin'|20–40|Coffee|",
+          "Starbucks|35–60|Coffee|",
+          "Einstein Bros. Bagels|35–55|Bagels|",
+          "Subway|30–55|Subs|",
+          "Panda Express|35–55|Rice and noodles|",
+          "Baja Fresh|35–55|Mexican|"
+        ]
+      ]
+    ]
+  ],
+  "expense": [
+    [
+      "Hotel · SpringHill Suites",
+      "Hotel",
+      136.34
+    ],
+    [
+      "Uber · Doral → FLL",
+      "Transportation",
+      45.97
+    ],
+    [
+      "Uber · ATL → hotel",
+      "Transportation",
+      34.93
+    ],
+    [
+      "Atlanta CityPASS",
+      "Attractions",
+      461.2
+    ],
+    [
+      "Six Flags",
+      "Attractions",
+      118.89
+    ],
+    [
+      "SkyView Atlanta",
+      "Attractions",
+      55.53
+    ],
+    [
+      "Skyline Park",
+      "Attractions",
+      65.34
+    ],
+    [
+      "Saturday transit",
+      "Transportation",
+      20
+    ],
+    [
+      "Sunday Six Flags rideshare",
+      "Transportation",
+      90
+    ],
+    [
+      "Monday rideshares",
+      "Transportation",
+      55
+    ],
+    [
+      "Tuesday Fernbank/airport/Doral",
+      "Transportation",
+      120
+    ],
+    [
+      "Friday food",
+      "Food",
+      120
+    ],
+    [
+      "Saturday food",
+      "Food",
+      130
+    ],
+    [
+      "Sunday food",
+      "Food",
+      140
+    ],
+    [
+      "Monday food",
+      "Food",
+      135
+    ],
+    [
+      "Tuesday food",
+      "Food",
+      110
+    ]
+  ],
+  "options": [
+    [
+      "Botanical Garden Lights",
+      79.8
+    ],
+    [
+      "The Battery",
+      0
+    ],
+    [
+      "Stone Mountain Christmas",
+      160
+    ],
+    [
+      "Lights of Life",
+      15
+    ],
+    [
+      "Indoor movie backup",
+      70
+    ]
+  ],
+  "transOptions": [
+    [
+      "Economy",
+      180.9,
+      "Transit-heavy; Six Flags service unverified"
+    ],
+    [
+      "Balanced",
+      365.9,
+      "Walking, transit and rideshare"
+    ],
+    [
+      "Rideshare-heavy",
+      420.9,
+      "More direct car journeys"
+    ]
+  ],
+  "nights": [
+    [
+      "Friday",
+      "SkyView Atlanta",
+      "~7:30 PM",
+      "$55.53 planned",
+      "Downtown walk",
+      "168 Luckie St NW, Atlanta, GA",
+      "https://www.skyviewatlanta.com/"
+    ],
+    [
+      "Saturday",
+      "Atlantic Station holiday evening",
+      "5–8:30 PM",
+      "Free to explore",
+      "Transit / rideshare",
+      "1380 Atlantic Dr NW, Atlanta, GA",
+      "https://atlanticstation.com/"
+    ],
+    [
+      "Saturday",
+      "Optional ice skating",
+      "Evening",
+      "TBD",
+      "At Atlantic Station",
+      "Atlantic Station, Atlanta, GA",
+      "https://atlanticstation.com/"
+    ],
+    [
+      "Sunday",
+      "Six Flags Holiday in the Park",
+      "2–8 PM planned",
+      "$118.89 planned",
+      "Austell rideshare",
+      "275 Riverside Pkwy, Austell, GA",
+      "https://www.sixflags.com/overgeorgia/events/holiday-in-the-park"
+    ],
+    [
+      "Monday",
+      "Skyline Park",
+      "6:30–8 PM",
+      "$65.34 planned",
+      "At Ponce",
+      "675 Ponce De Leon Ave NE, Atlanta, GA",
+      "https://poncecitymarket.com/directory/skyline-park/"
+    ],
+    [
+      "Optional",
+      "Botanical Garden Lights",
+      "Evening",
+      "From $79.80",
+      "Midtown detour",
+      "1345 Piedmont Ave NE, Atlanta, GA",
+      "https://atlantabg.org/calendar/garden-lights-holiday-nights/"
+    ],
+    [
+      "Optional",
+      "The Battery Atlanta",
+      "Evening",
+      "Free entry",
+      "Cumberland detour",
+      "800 Battery Ave SE, Atlanta, GA",
+      "https://batteryatl.com/"
+    ],
+    [
+      "Optional",
+      "Stone Mountain Christmas",
+      "Evening",
+      "~$160+",
+      "Major detour",
+      "1000 Robert E Lee Blvd, Stone Mountain, GA",
+      "https://stonemountainpark.com/"
+    ],
+    [
+      "Optional",
+      "Lights of Life",
+      "Evening",
+      "~$15/car",
+      "Vehicle needed",
+      "1269 Barclay Cir SE, Marietta, GA",
+      "https://www.google.com/search?q=Lights+of+Life+Marietta+2026"
+    ],
+    [
+      "Weather backup",
+      "Indoor movie / entertainment",
+      "Flexible",
+      "~$70 allowance",
+      "Nearby venue",
+      "Atlantic Station, Atlanta, GA",
+      "https://www.google.com/maps/search/?api=1&query=cinema+Atlantic+Station+Atlanta"
+    ]
+  ],
+  "todo": [
+    "Confirm Frontier flights and baggage",
+    "Confirm hotel and luggage storage",
+    "Verify reserved Uber charges",
+    "Confirm actual attraction payment statuses",
+    "Check CityPASS reservations",
+    "Confirm Christmas Day dining",
+    "Verify Six Flags Dec 27 operating hours",
+    "Check Atlantic Station skating",
+    "Confirm Skyline Park holiday hours",
+    "Check Botanical Garden if adding",
+    "Review MARTA holiday schedules",
+    "Check weather and pack layers",
+    "Save all tickets offline",
+    "Maintain ATL airport departure buffer",
+    "Confirm FLL return transportation"
+  ],
+  "restaurants": [
+    {
+      "id": "food-0",
+      "name": "Atlanta Breakfast Club",
+      "price": "75–110",
+      "description": "Southern breakfast, chicken and waffles",
+      "flag": "R",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Breakfast",
+      "earlierVersions": [
+        {
+          "name": "Atlanta Breakfast Club",
+          "price": "75–110",
+          "description": "Southern breakfast; chicken and waffles",
+          "flag": "R",
+          "area": "Friday · Downtown",
+          "group": "Breakfast & quick meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Atlanta Breakfast Club",
+          "price": "75–110",
+          "description": "Southern breakfast and chicken waffles",
+          "flag": "R",
+          "area": "Friday · Downtown",
+          "group": "Breakfast",
+          "sourceNode": "7d844a6d-0839-4a03-bf29-e8d56fd39aca"
+        }
+      ]
+    },
+    {
+      "id": "food-1",
+      "name": "Waffle House",
+      "price": "35–55",
+      "description": "Waffles, hash browns, diner breakfast",
+      "flag": "R",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Breakfast",
+      "earlierVersions": [
+        {
+          "name": "Waffle House",
+          "price": "35–55",
+          "description": "Southern diner breakfast",
+          "flag": "R",
+          "area": "Friday · Downtown",
+          "group": "Breakfast & quick meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Waffle House",
+          "price": "35–55",
+          "description": "Diner breakfast",
+          "flag": "R",
+          "area": "Friday · Downtown",
+          "group": "Breakfast",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        },
+        {
+          "name": "Waffle House",
+          "price": "35–55",
+          "description": "Diner breakfast, waffles and hash browns",
+          "flag": "R",
+          "area": "Friday · Downtown",
+          "group": "Breakfast",
+          "sourceNode": "40a6c786-ca5b-4c22-aea6-acaf4a019c98"
+        },
+        {
+          "name": "Waffle House",
+          "price": "35–55",
+          "description": "Waffles, hash browns and diner breakfast",
+          "flag": "R",
+          "area": "Friday · Downtown",
+          "group": "Breakfast",
+          "sourceNode": "4d489782-e738-4bb8-adeb-3cab2a0e7ad4"
+        }
+      ]
+    },
+    {
+      "id": "food-2",
+      "name": "Breakfast on Luckie",
+      "price": "40–65",
+      "description": "Breakfast café",
+      "flag": "",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Breakfast",
+      "earlierVersions": [
+        {
+          "name": "Breakfast on Luckie",
+          "price": "40–65",
+          "description": "Breakfast plates and café",
+          "flag": "",
+          "area": "Friday · Downtown",
+          "group": "Breakfast & quick meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-3",
+      "name": "Eggslut",
+      "price": "40–60",
+      "description": "Egg sandwiches; verify location",
+      "flag": "U",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Breakfast",
+      "earlierVersions": [
+        {
+          "name": "Eggslut",
+          "price": "40–60",
+          "description": "Egg sandwiches; branch unverified",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Breakfast & quick meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Eggslut",
+          "price": "40–60",
+          "description": "Egg sandwiches; verify branch",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Breakfast",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        }
+      ]
+    },
+    {
+      "id": "food-4",
+      "name": "Big Dave's Cheesesteaks",
+      "price": "45–65",
+      "description": "Cheesesteaks and egg rolls",
+      "flag": "R",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Lunch / dinner",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-5",
+      "name": "The Food Shoppe",
+      "price": "45–70",
+      "description": "Cajun and Creole comfort food",
+      "flag": "R",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Lunch / dinner",
+      "earlierVersions": [
+        {
+          "name": "The Food Shoppe",
+          "price": "45–70",
+          "description": "Cajun / Creole comfort food",
+          "flag": "R",
+          "area": "Friday · Downtown",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "The Food Shoppe",
+          "price": "45–70",
+          "description": "Cajun and Creole",
+          "flag": "R",
+          "area": "Friday · Downtown",
+          "group": "Lunch / Dinner",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        }
+      ]
+    },
+    {
+      "id": "food-6",
+      "name": "Rock's Chicken & Fries",
+      "price": "35–50",
+      "description": "Chicken and fries; verify",
+      "flag": "U",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Lunch / dinner",
+      "earlierVersions": [
+        {
+          "name": "Rock's Chicken & Fries",
+          "price": "35–50",
+          "description": "Chicken and fries; branch verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Rock's Chicken & Fries",
+          "price": "35–50",
+          "description": "Chicken and fries; verify branch",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / Dinner",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        }
+      ]
+    },
+    {
+      "id": "food-7",
+      "name": "Dos Bocas",
+      "price": "65–100",
+      "description": "Cajun and Tex-Mex",
+      "flag": "",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Lunch / dinner",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-8",
+      "name": "Park27 Korean BBQ",
+      "price": "100–160",
+      "description": "Korean barbecue; verify",
+      "flag": "U",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Lunch / dinner",
+      "earlierVersions": [
+        {
+          "name": "Park 27 Korean BBQ",
+          "price": "100–160",
+          "description": "Korean BBQ; verify operation",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Park27 Korean BBQ",
+          "price": "100–160",
+          "description": "Korean BBQ; verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / Dinner",
+          "sourceNode": "7d844a6d-0839-4a03-bf29-e8d56fd39aca"
+        },
+        {
+          "name": "Park27 Korean BBQ",
+          "price": "100–160",
+          "description": "Korean barbecue; verify branch",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / dinner",
+          "sourceNode": "40a6c786-ca5b-4c22-aea6-acaf4a019c98"
+        }
+      ]
+    },
+    {
+      "id": "food-9",
+      "name": "Johnny Rockets",
+      "price": "50–75",
+      "description": "Burgers and shakes",
+      "flag": "",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Lunch / dinner",
+      "earlierVersions": [
+        {
+          "name": "Johnny Rockets",
+          "price": "55–85",
+          "description": "Burgers and fries",
+          "flag": "",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Park meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Johnny Rockets",
+          "price": "55–85",
+          "description": "Burgers",
+          "flag": "",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Park meals",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        }
+      ]
+    },
+    {
+      "id": "food-10",
+      "name": "Shake Shack",
+      "price": "50–75",
+      "description": "Burgers and fries; verify",
+      "flag": "U",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Lunch / dinner",
+      "earlierVersions": [
+        {
+          "name": "Shake Shack",
+          "price": "50–75",
+          "description": "Burgers and custard; branch verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Shake Shack",
+          "price": "50–75",
+          "description": "Burgers and custard; verify branch",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / Dinner",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        },
+        {
+          "name": "Shake Shack",
+          "price": "50–75",
+          "description": "Burgers; verify branch",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / Dinner",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        },
+        {
+          "name": "Shake Shack",
+          "price": "50–75",
+          "description": "Burgers and fries; verify branch",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / dinner",
+          "sourceNode": "40a6c786-ca5b-4c22-aea6-acaf4a019c98"
+        }
+      ]
+    },
+    {
+      "id": "food-11",
+      "name": "Baja Fresh",
+      "price": "35–55",
+      "description": "Burritos and bowls; verify",
+      "flag": "U",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Lunch / dinner",
+      "earlierVersions": [
+        {
+          "name": "Baja Fresh",
+          "price": "35–55",
+          "description": "Mexican fast casual; branch verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Baja Fresh",
+          "price": "35–55",
+          "description": "Mexican fast casual",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Baja Fresh",
+          "price": "35–55",
+          "description": "Mexican fast casual; verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / Dinner",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        },
+        {
+          "name": "Baja Fresh",
+          "price": "35–55",
+          "description": "Mexican fast casual; verify branch",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / Dinner",
+          "sourceNode": "7d844a6d-0839-4a03-bf29-e8d56fd39aca"
+        },
+        {
+          "name": "Baja Fresh",
+          "price": "35–55",
+          "description": "Mexican; verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / Dinner",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        },
+        {
+          "name": "Baja Fresh",
+          "price": "35–55",
+          "description": "Mexican",
+          "flag": "",
+          "area": "Additional chains",
+          "group": "Chain alternatives",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        },
+        {
+          "name": "Baja Fresh",
+          "price": "35–55",
+          "description": "Mexican bowls and burritos; verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / dinner",
+          "sourceNode": "40a6c786-ca5b-4c22-aea6-acaf4a019c98"
+        },
+        {
+          "name": "Baja Fresh",
+          "price": "35–55",
+          "description": "Burritos and bowls; verify branch",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / dinner",
+          "sourceNode": "4d489782-e738-4bb8-adeb-3cab2a0e7ad4"
+        }
+      ]
+    },
+    {
+      "id": "food-12",
+      "name": "Margaritaville",
+      "price": "70–110",
+      "description": "American casual; verify",
+      "flag": "U",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Lunch / dinner",
+      "earlierVersions": [
+        {
+          "name": "Margaritaville",
+          "price": "70–110",
+          "description": "American casual; branch verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-13",
+      "name": "Park Bar",
+      "price": "60–90",
+      "description": "Pub food",
+      "flag": "",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Lunch / dinner",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-14",
+      "name": "CTR Food Works",
+      "price": "45–75",
+      "description": "Food-hall candidate; verify",
+      "flag": "U",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Lunch / dinner",
+      "earlierVersions": [
+        {
+          "name": "CTR Food Works",
+          "price": "45–75",
+          "description": "Food hall candidate; unverified",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "CTR Food Works",
+          "price": "45–75",
+          "description": "Food hall candidate; verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / Dinner",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        },
+        {
+          "name": "CTR Food Works",
+          "price": "45–75",
+          "description": "Food hall; verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / dinner",
+          "sourceNode": "4d489782-e738-4bb8-adeb-3cab2a0e7ad4"
+        }
+      ]
+    },
+    {
+      "id": "food-15",
+      "name": "The Yard Milkshake Bar",
+      "price": "70–100",
+      "description": "Elaborate milkshakes; verify",
+      "flag": "U",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Dessert / coffee",
+      "earlierVersions": [
+        {
+          "name": "The Yard Milkshake Bar",
+          "price": "70–100",
+          "description": "Specialty milkshakes; branch verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Coffee & desserts",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "The Yard Milkshake Bar",
+          "price": "70–100",
+          "description": "Specialty milkshakes; verify branch",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Dessert / Coffee",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        },
+        {
+          "name": "The Yard Milkshake Bar",
+          "price": "70–100",
+          "description": "Specialty milkshakes; verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Dessert / Coffee",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        }
+      ]
+    },
+    {
+      "id": "food-16",
+      "name": "Sub Zero Nitrogen Ice Cream",
+      "price": "25–40",
+      "description": "Nitrogen ice cream; verify",
+      "flag": "U",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Dessert / coffee",
+      "earlierVersions": [
+        {
+          "name": "Sub Zero Nitrogen Ice Cream",
+          "price": "25–40",
+          "description": "Ice cream; branch verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Coffee & desserts",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Sub Zero Nitrogen Ice Cream",
+          "price": "25–40",
+          "description": "Ice cream; verify branch",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Dessert / Coffee",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        },
+        {
+          "name": "Sub Zero Nitrogen Ice Cream",
+          "price": "25–40",
+          "description": "Ice cream; verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Dessert / Coffee",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        }
+      ]
+    },
+    {
+      "id": "food-17",
+      "name": "Omni hotel café",
+      "price": "15–28",
+      "description": "Coffee and pastries; verify",
+      "flag": "U",
+      "area": "Friday · Downtown",
+      "areaIndex": 0,
+      "group": "Dessert / coffee",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-18",
+      "name": "The Varsity",
+      "price": "35–55",
+      "description": "Chili dogs, Frosted Orange; North Avenue detour",
+      "flag": "R",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": [
+        {
+          "name": "The Varsity",
+          "price": "35–55",
+          "description": "Classic Atlanta chili dogs and Frosted Orange",
+          "flag": "R",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "The Varsity",
+          "price": "35–55",
+          "description": "Atlanta chili dogs and Frosted Orange; North Avenue detour",
+          "flag": "R",
+          "area": "Saturday · Atlantic Station",
+          "group": "Lunch / Dinner",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        },
+        {
+          "name": "The Varsity",
+          "price": "35–55",
+          "description": "Atlanta chili dogs; North Avenue detour",
+          "flag": "R",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        }
+      ]
+    },
+    {
+      "id": "food-19",
+      "name": "Angry Crab Shack",
+      "price": "100–190",
+      "description": "Seafood boil; verify",
+      "flag": "U",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": [
+        {
+          "name": "Angry Crab Shack",
+          "price": "100–190",
+          "description": "Seafood boil; branch verify",
+          "flag": "U",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Angry Crab Shack",
+          "price": "100–190",
+          "description": "Seafood boil; verify branch",
+          "flag": "U",
+          "area": "Saturday · Atlantic Station",
+          "group": "Lunch / Dinner",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        },
+        {
+          "name": "Angry Crab Shack",
+          "price": "100–190",
+          "description": "Seafood boil; verify location",
+          "flag": "U",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "40a6c786-ca5b-4c22-aea6-acaf4a019c98"
+        }
+      ]
+    },
+    {
+      "id": "food-20",
+      "name": "Gyu-Kaku",
+      "price": "100–160",
+      "description": "Japanese barbecue",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-21",
+      "name": "Azotea Cantina",
+      "price": "65–100",
+      "description": "Mexican",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": [
+        {
+          "name": "Azotea Cantina",
+          "price": "65–100",
+          "description": "Mexican cuisine",
+          "flag": "",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "40a6c786-ca5b-4c22-aea6-acaf4a019c98"
+        }
+      ]
+    },
+    {
+      "id": "food-22",
+      "name": "HOBNOB",
+      "price": "65–100",
+      "description": "Southern tavern food",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": [
+        {
+          "name": "HOBNOB",
+          "price": "65–100",
+          "description": "Southern tavern",
+          "flag": "",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        }
+      ]
+    },
+    {
+      "id": "food-23",
+      "name": "Yard House",
+      "price": "70–110",
+      "description": "American grill",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-24",
+      "name": "BGR",
+      "price": "50–70",
+      "description": "Burgers",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-25",
+      "name": "Ikara",
+      "price": "100–180",
+      "description": "Indian; verify",
+      "flag": "U",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": [
+        {
+          "name": "Ikara",
+          "price": "100–180",
+          "description": "Indian; branch verify",
+          "flag": "U",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Ikara",
+          "price": "100–180",
+          "description": "Indian; verify branch",
+          "flag": "U",
+          "area": "Saturday · Atlantic Station",
+          "group": "Lunch / Dinner",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        },
+        {
+          "name": "Ikara",
+          "price": "100–180",
+          "description": "Indian cuisine; verify",
+          "flag": "U",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "40a6c786-ca5b-4c22-aea6-acaf4a019c98"
+        }
+      ]
+    },
+    {
+      "id": "food-26",
+      "name": "Pho 24",
+      "price": "45–70",
+      "description": "Vietnamese pho",
+      "flag": "R",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-27",
+      "name": "SriThai",
+      "price": "55–85",
+      "description": "Thai and Japanese",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-28",
+      "name": "Salata",
+      "price": "45–65",
+      "description": "Salads and wraps",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-29",
+      "name": "Poké Bar",
+      "price": "45–70",
+      "description": "Poke bowls",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-30",
+      "name": "Atlantic Grill",
+      "price": "60–95",
+      "description": "American grill",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-31",
+      "name": "17th & State",
+      "price": "65–110",
+      "description": "American; verify",
+      "flag": "U",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": [
+        {
+          "name": "17th & State",
+          "price": "65–110",
+          "description": "American; status verify",
+          "flag": "U",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "17th & State",
+          "price": "65–110",
+          "description": "American; verify status",
+          "flag": "U",
+          "area": "Saturday · Atlantic Station",
+          "group": "Lunch / Dinner",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        }
+      ]
+    },
+    {
+      "id": "food-32",
+      "name": "Rosé Bistro",
+      "price": "65–110",
+      "description": "Bistro",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": [
+        {
+          "name": "Rosé Bistro",
+          "price": "65–110",
+          "description": "Bistro meals",
+          "flag": "",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Rosé Bistro",
+          "price": "65–110",
+          "description": "Bistro dining",
+          "flag": "",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "40a6c786-ca5b-4c22-aea6-acaf4a019c98"
+        }
+      ]
+    },
+    {
+      "id": "food-33",
+      "name": "California Pizza Kitchen",
+      "price": "55–90",
+      "description": "Pizza and pasta",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-34",
+      "name": "Subway",
+      "price": "30–55",
+      "description": "Sandwiches",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": [
+        {
+          "name": "Subway",
+          "price": "30–55",
+          "description": "Subs",
+          "flag": "",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Subway",
+          "price": "30–55",
+          "description": "Sub sandwiches",
+          "flag": "",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "40a6c786-ca5b-4c22-aea6-acaf4a019c98"
+        }
+      ]
+    },
+    {
+      "id": "food-35",
+      "name": "Lazy Llama",
+      "price": "45–75",
+      "description": "Crepes and bagels",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": [
+        {
+          "name": "Lazy Llama",
+          "price": "45–75",
+          "description": "Crepes, bagels and coffee",
+          "flag": "",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-36",
+      "name": "Paris Bistro",
+      "price": "50–85",
+      "description": "French; verify",
+      "flag": "U",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": [
+        {
+          "name": "Paris Bistro",
+          "price": "50–85",
+          "description": "French bistro; verify",
+          "flag": "U",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-37",
+      "name": "Rising Roll",
+      "price": "40–65",
+      "description": "Sandwiches; verify",
+      "flag": "U",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-38",
+      "name": "NaanStop",
+      "price": "40–65",
+      "description": "Indian wraps; verify",
+      "flag": "U",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": [
+        {
+          "name": "NaanStop",
+          "price": "40–65",
+          "description": "Indian wraps; verify tenant",
+          "flag": "U",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-39",
+      "name": "Toscano",
+      "price": "65–105",
+      "description": "Italian; verify",
+      "flag": "U",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-40",
+      "name": "Allora",
+      "price": "75–120",
+      "description": "Italian; verify",
+      "flag": "U",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-41",
+      "name": "Yonutz",
+      "price": "25–45",
+      "description": "Donuts and ice cream",
+      "flag": "R",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Coffee / sweets",
+      "earlierVersions": [
+        {
+          "name": "Yonutz",
+          "price": "25–45",
+          "description": "Smashed donuts and ice cream",
+          "flag": "R",
+          "area": "Saturday · Atlantic Station",
+          "group": "Coffee & sweets",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-42",
+      "name": "Kilwins",
+      "price": "20–40",
+      "description": "Chocolate and ice cream",
+      "flag": "R",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Coffee / sweets",
+      "earlierVersions": [
+        {
+          "name": "Kilwins",
+          "price": "20–40",
+          "description": "Chocolate, fudge and ice cream",
+          "flag": "R",
+          "area": "Saturday · Atlantic Station",
+          "group": "Coffee & sweets",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-43",
+      "name": "illy",
+      "price": "18–30",
+      "description": "Espresso",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Coffee / sweets",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-44",
+      "name": "Lavazza at Regal",
+      "price": "16–30",
+      "description": "Coffee",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Coffee / sweets",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-45",
+      "name": "Starbucks in Target",
+      "price": "18–32",
+      "description": "Coffee",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Coffee / sweets",
+      "earlierVersions": [
+        {
+          "name": "Starbucks in Target",
+          "price": "18–32",
+          "description": "Coffee and refreshers",
+          "flag": "",
+          "area": "Saturday · Atlantic Station",
+          "group": "Coffee & sweets",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-46",
+      "name": "B-Fresh",
+      "price": "24–40",
+      "description": "Smoothies",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Coffee / sweets",
+      "earlierVersions": [
+        {
+          "name": "B-Fresh",
+          "price": "24–40",
+          "description": "Smoothies and juices",
+          "flag": "",
+          "area": "Saturday · Atlantic Station",
+          "group": "Coffee & sweets",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-47",
+      "name": "Munster Cookies",
+      "price": "15–30",
+      "description": "Cookies; verify",
+      "flag": "U",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Coffee / sweets",
+      "earlierVersions": [
+        {
+          "name": "Munster Cookies",
+          "price": "15–30",
+          "description": "Cookies; verify tenant",
+          "flag": "U",
+          "area": "Saturday · Atlantic Station",
+          "group": "Coffee & sweets",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-48",
+      "name": "IT'SUGAR",
+      "price": "10–30",
+      "description": "Candy",
+      "flag": "",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Coffee / sweets",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-49",
+      "name": "Playa Bowls",
+      "price": "30–55",
+      "description": "Açaí bowls; verify",
+      "flag": "U",
+      "area": "Saturday · Atlantic Station",
+      "areaIndex": 1,
+      "group": "Coffee / sweets",
+      "earlierVersions": [
+        {
+          "name": "Playa Bowls",
+          "price": "30–55",
+          "description": "Açaí; opening status unconfirmed",
+          "flag": "U",
+          "area": "Saturday · Atlantic Station",
+          "group": "Coffee & sweets",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Playa Bowls",
+          "price": "30–55",
+          "description": "Açaí; opening unconfirmed",
+          "flag": "U",
+          "area": "Saturday · Atlantic Station",
+          "group": "Coffee & sweets",
+          "sourceNode": "7d844a6d-0839-4a03-bf29-e8d56fd39aca"
+        }
+      ]
+    },
+    {
+      "id": "food-50",
+      "name": "Johnny Rockets",
+      "price": "55–85",
+      "description": "Burgers",
+      "flag": "",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Park meals",
+      "earlierVersions": [
+        {
+          "name": "Johnny Rockets",
+          "price": "50–75",
+          "description": "Burgers and shakes",
+          "flag": "",
+          "area": "Friday · Downtown",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Johnny Rockets",
+          "price": "55–85",
+          "description": "Burgers and fries",
+          "flag": "",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Park meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-51",
+      "name": "Panda Express",
+      "price": "50–75",
+      "description": "Rice and noodles",
+      "flag": "",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Park meals",
+      "earlierVersions": [
+        {
+          "name": "Panda Express",
+          "price": "35–55",
+          "description": "Rice and noodles",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-52",
+      "name": "JB's Sports Bar & Grille",
+      "price": "60–95",
+      "description": "American grill",
+      "flag": "",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Park meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-53",
+      "name": "Dee Jay's Diner",
+      "price": "50–85",
+      "description": "Diner meals",
+      "flag": "",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Park meals",
+      "earlierVersions": [
+        {
+          "name": "Dee Jay's Diner",
+          "price": "50–85",
+          "description": "Diner and shakes",
+          "flag": "",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Park meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Dee Jay's Diner",
+          "price": "50–85",
+          "description": "Diner",
+          "flag": "",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Park meals",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        }
+      ]
+    },
+    {
+      "id": "food-54",
+      "name": "Macho Nacho",
+      "price": "45–75",
+      "description": "Nachos",
+      "flag": "",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Park meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-55",
+      "name": "Daddy O's BBQ",
+      "price": "55–90",
+      "description": "Barbecue; verify",
+      "flag": "U",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Park meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-56",
+      "name": "Firehouse BBQ",
+      "price": "55–90",
+      "description": "Barbecue",
+      "flag": "",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Park meals",
+      "earlierVersions": [
+        {
+          "name": "Firehouse BBQ",
+          "price": "55–90",
+          "description": "Barbecue and seasonal turkey",
+          "flag": "",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Park meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-57",
+      "name": "Georgia Sandwich Company",
+      "price": "45–75",
+      "description": "Sandwiches",
+      "flag": "R",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Park meals",
+      "earlierVersions": [
+        {
+          "name": "Georgia Sandwich Company",
+          "price": "45–75",
+          "description": "Sandwiches and turkey melt",
+          "flag": "R",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Park meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-58",
+      "name": "Gingerbread Cookie Bliss Shake",
+      "price": "10–18",
+      "description": "Seasonal shake; single serving",
+      "flag": "R",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Holiday treats",
+      "earlierVersions": [
+        {
+          "name": "Gingerbread Cookie Bliss Shake",
+          "price": "10–18",
+          "description": "Seasonal shake; per serving",
+          "flag": "R",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Holiday treats",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Gingerbread Cookie Bliss Shake",
+          "price": "10–18",
+          "description": "Seasonal shake, single serving",
+          "flag": "R",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Holiday treats",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        }
+      ]
+    },
+    {
+      "id": "food-59",
+      "name": "Cranberry Bliss Turkey Melt",
+      "price": "60–88",
+      "description": "Seasonal turkey sandwiches",
+      "flag": "R",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Holiday treats",
+      "earlierVersions": [
+        {
+          "name": "Cranberry Bliss Turkey Melt",
+          "price": "60–88",
+          "description": "Seasonal sandwiches; four estimated",
+          "flag": "R",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Holiday treats",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Cranberry Bliss Turkey Melt",
+          "price": "60–88",
+          "description": "Seasonal sandwiches for four",
+          "flag": "R",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Seasonal treats",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        },
+        {
+          "name": "Cranberry Bliss Turkey Melt",
+          "price": "60–88",
+          "description": "Seasonal sandwiches",
+          "flag": "R",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Holiday treats",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        }
+      ]
+    },
+    {
+      "id": "food-60",
+      "name": "Cajun Smoked Turkey",
+      "price": "55–90",
+      "description": "Seasonal barbecue",
+      "flag": "",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Holiday treats",
+      "earlierVersions": [
+        {
+          "name": "Cajun Smoked Turkey",
+          "price": "55–90",
+          "description": "Seasonal BBQ meal estimate",
+          "flag": "",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Holiday treats",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Cajun Smoked Turkey",
+          "price": "55–90",
+          "description": "Seasonal barbecue meal",
+          "flag": "",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Seasonal treats",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        }
+      ]
+    },
+    {
+      "id": "food-61",
+      "name": "Holiday s'mores",
+      "price": "15–35",
+      "description": "Seasonal treats",
+      "flag": "R",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Holiday treats",
+      "earlierVersions": [
+        {
+          "name": "Holiday s'mores",
+          "price": "15–35",
+          "description": "Shared marshmallow treats",
+          "flag": "R",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Holiday treats",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Holiday s'mores",
+          "price": "15–35",
+          "description": "Marshmallow treats",
+          "flag": "R",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Seasonal treats",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        }
+      ]
+    },
+    {
+      "id": "food-62",
+      "name": "Hot chocolate",
+      "price": "15–30",
+      "description": "Hot cocoa",
+      "flag": "",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Holiday treats",
+      "earlierVersions": [
+        {
+          "name": "Hot chocolate",
+          "price": "15–30",
+          "description": "Seasonal cocoa",
+          "flag": "",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Holiday treats",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Hot chocolate",
+          "price": "15–30",
+          "description": "Cocoa",
+          "flag": "",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Holiday treats",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        }
+      ]
+    },
+    {
+      "id": "food-63",
+      "name": "Funnel cakes and churros",
+      "price": "15–40",
+      "description": "Sweet treats",
+      "flag": "",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Holiday treats",
+      "earlierVersions": [
+        {
+          "name": "Funnel cakes and churros",
+          "price": "15–40",
+          "description": "Park desserts",
+          "flag": "",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Holiday treats",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Funnel cakes and churros",
+          "price": "15–40",
+          "description": "Desserts",
+          "flag": "",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Holiday treats",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        }
+      ]
+    },
+    {
+      "id": "food-64",
+      "name": "Peach Blueberry Cobbler",
+      "price": "15–35",
+      "description": "Seasonal dessert",
+      "flag": "",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Holiday treats",
+      "earlierVersions": [
+        {
+          "name": "Peach Blueberry Cobbler",
+          "price": "15–35",
+          "description": "Seasonal dessert; estimate",
+          "flag": "",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Holiday treats",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-65",
+      "name": "North Pole Brownie Crunch",
+      "price": "15–35",
+      "description": "Seasonal dessert",
+      "flag": "",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Holiday treats",
+      "earlierVersions": [
+        {
+          "name": "North Pole Brownie Crunch",
+          "price": "15–35",
+          "description": "Seasonal funnel cake; estimate",
+          "flag": "",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Holiday treats",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "North Pole Brownie Crunch",
+          "price": "15–35",
+          "description": "Seasonal funnel cake",
+          "flag": "",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Seasonal treats",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        }
+      ]
+    },
+    {
+      "id": "food-66",
+      "name": "Wallace Barbecue",
+      "price": "50–85",
+      "description": "Southern barbecue",
+      "flag": "R",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Austell detours",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-67",
+      "name": "Taqueria Margarita",
+      "price": "45–75",
+      "description": "Mexican",
+      "flag": "",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Austell detours",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-68",
+      "name": "South Cobb Diner",
+      "price": "50–85",
+      "description": "Southern diner",
+      "flag": "",
+      "area": "Sunday · Six Flags / Austell",
+      "areaIndex": 2,
+      "group": "Austell detours",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-69",
+      "name": "Grindhouse Killer Burgers",
+      "price": "45–65",
+      "description": "Burgers",
+      "flag": "R",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Zoo / Grant Park",
+      "earlierVersions": [
+        {
+          "name": "Grindhouse Killer Burgers",
+          "price": "45–65",
+          "description": "Local burgers",
+          "flag": "R",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Zoo / Grant Park",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-70",
+      "name": "Ria's Bluebird",
+      "price": "55–85",
+      "description": "Southern brunch",
+      "flag": "R",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Zoo / Grant Park",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-71",
+      "name": "Six Feet Under",
+      "price": "65–100",
+      "description": "Seafood",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Zoo / Grant Park",
+      "earlierVersions": [
+        {
+          "name": "Six Feet Under",
+          "price": "65–100",
+          "description": "Seafood and Southern",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Zoo / Grant Park",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-72",
+      "name": "Slutty Vegan",
+      "price": "55–75",
+      "description": "Plant-based burgers; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Zoo / Grant Park",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-73",
+      "name": "Grecian Gyro",
+      "price": "40–55",
+      "description": "Greek wraps",
+      "flag": "R",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Zoo / Grant Park",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-74",
+      "name": "Daddy D'z BBQ Joynt",
+      "price": "50–80",
+      "description": "Barbecue; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Zoo / Grant Park",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-75",
+      "name": "Mix'd Up Burgers",
+      "price": "45–65",
+      "description": "Burgers; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Zoo / Grant Park",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-76",
+      "name": "Zoo Nourish Café",
+      "price": "45–70",
+      "description": "Zoo sandwiches",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Zoo / Grant Park",
+      "earlierVersions": [
+        {
+          "name": "Zoo Nourish Café",
+          "price": "45–70",
+          "description": "Sandwiches and salads; verify",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Zoo / Grant Park",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Zoo Nourish Café",
+          "price": "45–70",
+          "description": "Sandwiches and salads",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Zoo & Grant Park",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        },
+        {
+          "name": "Zoo Nourish Café",
+          "price": "45–70",
+          "description": "Sandwiches",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Zoo / Grant Park",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        }
+      ]
+    },
+    {
+      "id": "food-77",
+      "name": "Willie B.'s Pizza",
+      "price": "40–65",
+      "description": "Zoo pizza",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Zoo / Grant Park",
+      "earlierVersions": [
+        {
+          "name": "Willie B.'s Pizza",
+          "price": "40–65",
+          "description": "Zoo concession; verify",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Zoo / Grant Park",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Willie B.'s Pizza",
+          "price": "40–65",
+          "description": "Zoo concession",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Zoo & Grant Park",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        }
+      ]
+    },
+    {
+      "id": "food-78",
+      "name": "Go Dogs Food Truck",
+      "price": "35–55",
+      "description": "Hot dogs; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Zoo / Grant Park",
+      "earlierVersions": [
+        {
+          "name": "Go Dogs Food Truck",
+          "price": "35–55",
+          "description": "Zoo hot dogs; verify",
+          "flag": "U",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Zoo / Grant Park",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-79",
+      "name": "The COOP Food Truck",
+      "price": "40–65",
+      "description": "Chicken; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Zoo / Grant Park",
+      "earlierVersions": [
+        {
+          "name": "The COOP Food Truck",
+          "price": "40–65",
+          "description": "Zoo chicken; verify",
+          "flag": "U",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Zoo / Grant Park",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-80",
+      "name": "Sips",
+      "price": "15–30",
+      "description": "Drinks",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Zoo / Grant Park",
+      "earlierVersions": [
+        {
+          "name": "Sips",
+          "price": "15–30",
+          "description": "Zoo drinks; verify",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Zoo / Grant Park",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Sips",
+          "price": "15–30",
+          "description": "Zoo drinks",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Zoo & Grant Park",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        }
+      ]
+    },
+    {
+      "id": "food-81",
+      "name": "Fro-Zen",
+      "price": "15–30",
+      "description": "Frozen treats",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Zoo / Grant Park",
+      "earlierVersions": [
+        {
+          "name": "Fro-Zen",
+          "price": "15–30",
+          "description": "Zoo frozen treats; verify",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Zoo / Grant Park",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Fro-Zen",
+          "price": "15–30",
+          "description": "Zoo frozen treats",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Zoo & Grant Park",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        }
+      ]
+    },
+    {
+      "id": "food-82",
+      "name": "Ben & Jerry's",
+      "price": "20–35",
+      "description": "Ice cream",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Zoo / Grant Park",
+      "earlierVersions": [
+        {
+          "name": "Ben & Jerry's",
+          "price": "20–35",
+          "description": "Zoo ice cream; verify",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Zoo / Grant Park",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Ben & Jerry's",
+          "price": "20–35",
+          "description": "Zoo ice cream",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Zoo & Grant Park",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        }
+      ]
+    },
+    {
+      "id": "food-83",
+      "name": "H&F Burger",
+      "price": "55–85",
+      "description": "Burgers",
+      "flag": "R",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": [
+        {
+          "name": "H&F Burger",
+          "price": "55–85",
+          "description": "Local burgers",
+          "flag": "R",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Ponce meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-84",
+      "name": "Botiwalla",
+      "price": "45–65",
+      "description": "Indian street-food rolls and grilled meats",
+      "flag": "R",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": [
+        {
+          "name": "Botiwalla",
+          "price": "45–65",
+          "description": "Indian street food",
+          "flag": "R",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Ponce meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-85",
+      "name": "El Super Pan",
+      "price": "45–75",
+      "description": "Puerto Rican sandwiches",
+      "flag": "R",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-86",
+      "name": "Hop's Chicken",
+      "price": "45–70",
+      "description": "Fried chicken",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-87",
+      "name": "Terminal 26",
+      "price": "55–90",
+      "description": "Thai; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": [
+        {
+          "name": "Terminal 26",
+          "price": "55–90",
+          "description": "Thai street food; tenant verify",
+          "flag": "U",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Ponce meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Terminal 26",
+          "price": "55–90",
+          "description": "Thai street food; verify tenant",
+          "flag": "U",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Ponce meals",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        },
+        {
+          "name": "Terminal 26",
+          "price": "55–90",
+          "description": "Thai street food; verify",
+          "flag": "U",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Ponce meals",
+          "sourceNode": "7d844a6d-0839-4a03-bf29-e8d56fd39aca"
+        }
+      ]
+    },
+    {
+      "id": "food-88",
+      "name": "NoriFish",
+      "price": "65–110",
+      "description": "Sushi",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": [
+        {
+          "name": "NoriFish",
+          "price": "65–110",
+          "description": "Sushi and hand rolls",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Ponce meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-89",
+      "name": "Nine Mile Station",
+      "price": "90–150",
+      "description": "Rooftop American dining",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": [
+        {
+          "name": "Nine Mile Station",
+          "price": "90–150",
+          "description": "Rooftop American",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Ponce meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-90",
+      "name": "Bibi",
+      "price": "50–75",
+      "description": "Persian; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": [
+        {
+          "name": "Bibi",
+          "price": "50–75",
+          "description": "Persian street food; verify",
+          "flag": "U",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Ponce meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-91",
+      "name": "Okiboru",
+      "price": "55–80",
+      "description": "Ramen; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-92",
+      "name": "Umbrella Bar",
+      "price": "45–70",
+      "description": "Korean street food",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-93",
+      "name": "Minero",
+      "price": "50–80",
+      "description": "Mexican; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-94",
+      "name": "Jia",
+      "price": "55–85",
+      "description": "Sichuan",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-95",
+      "name": "Boom Boom Bao",
+      "price": "45–70",
+      "description": "Bao; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-96",
+      "name": "Vietvana",
+      "price": "45–75",
+      "description": "Vietnamese; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-97",
+      "name": "Lime Tiger",
+      "price": "45–75",
+      "description": "Thai; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": [
+        {
+          "name": "Lime Tiger",
+          "price": "45–75",
+          "description": "Thai street food; verify",
+          "flag": "U",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Ponce meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-98",
+      "name": "Bellina Alimentari",
+      "price": "65–105",
+      "description": "Italian",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-99",
+      "name": "Pancake Social",
+      "price": "55–85",
+      "description": "Brunch",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-100",
+      "name": "LaRayia's Bodega",
+      "price": "45–75",
+      "description": "Plant-based café; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-101",
+      "name": "Sweetgreen",
+      "price": "45–70",
+      "description": "Salads; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": [
+        {
+          "name": "Sweetgreen",
+          "price": "45–70",
+          "description": "Salads; branch verify",
+          "flag": "U",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Ponce meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Sweetgreen",
+          "price": "45–70",
+          "description": "Salads; verify branch",
+          "flag": "U",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Ponce meals",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        }
+      ]
+    },
+    {
+      "id": "food-102",
+      "name": "Atrium",
+      "price": "90–150",
+      "description": "Bistro",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": [
+        {
+          "name": "Atrium",
+          "price": "90–150",
+          "description": "American bistro",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Ponce meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-103",
+      "name": "City Winery",
+      "price": "85–145",
+      "description": "Dining and entertainment",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": [
+        {
+          "name": "City Winery",
+          "price": "85–145",
+          "description": "Restaurant and entertainment",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Ponce meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-104",
+      "name": "Pizza Jeans",
+      "price": "50–85",
+      "description": "Pizza; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": [
+        {
+          "name": "Pizza Jeans",
+          "price": "50–85",
+          "description": "Pizza; tenant verify",
+          "flag": "U",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Ponce meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Pizza Jeans",
+          "price": "50–85",
+          "description": "Pizza; verify tenant",
+          "flag": "U",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Ponce meals",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        }
+      ]
+    },
+    {
+      "id": "food-105",
+      "name": "Necessary Purveyor",
+      "price": "50–85",
+      "description": "Sandwiches; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Ponce meals",
+      "earlierVersions": [
+        {
+          "name": "Necessary Purveyor",
+          "price": "50–85",
+          "description": "Sandwiches and café",
+          "flag": "U",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Ponce meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-106",
+      "name": "Dancing Goats",
+      "price": "16–28",
+      "description": "Coffee",
+      "flag": "R",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Coffee / sweets",
+      "earlierVersions": [
+        {
+          "name": "Dancing Goats",
+          "price": "16–28",
+          "description": "Atlanta specialty coffee",
+          "flag": "R",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Coffee & desserts",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Dancing Goats",
+          "price": "16–28",
+          "description": "Specialty coffee",
+          "flag": "R",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Coffee & sweets",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        }
+      ]
+    },
+    {
+      "id": "food-107",
+      "name": "Spiller Park",
+      "price": "18–30",
+      "description": "Espresso",
+      "flag": "R",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Coffee / sweets",
+      "earlierVersions": [
+        {
+          "name": "Spiller Park",
+          "price": "18–30",
+          "description": "Espresso and matcha",
+          "flag": "R",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Coffee & desserts",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-108",
+      "name": "Recuerdos Café",
+      "price": "20–32",
+      "description": "Coffee detour",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Coffee / sweets",
+      "earlierVersions": [
+        {
+          "name": "Recuerdos Café",
+          "price": "20–32",
+          "description": "Coffee; detour",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Coffee & desserts",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-109",
+      "name": "Five Daughters Bakery",
+      "price": "20–35",
+      "description": "Donuts",
+      "flag": "R",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Coffee / sweets",
+      "earlierVersions": [
+        {
+          "name": "Five Daughters Bakery",
+          "price": "20–35",
+          "description": "100-layer donuts",
+          "flag": "R",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Coffee & desserts",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-110",
+      "name": "King of Pops",
+      "price": "16–28",
+      "description": "Ice pops",
+      "flag": "R",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Coffee / sweets",
+      "earlierVersions": [
+        {
+          "name": "King of Pops",
+          "price": "16–28",
+          "description": "Atlanta ice pops",
+          "flag": "R",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Coffee & desserts",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-111",
+      "name": "Honeysuckle Gelato",
+      "price": "22–32",
+      "description": "Gelato",
+      "flag": "R",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Coffee / sweets",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-112",
+      "name": "Saint Germain",
+      "price": "20–40",
+      "description": "Pastries",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Coffee / sweets",
+      "earlierVersions": [
+        {
+          "name": "Saint Germain",
+          "price": "20–40",
+          "description": "French pastries",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Coffee & desserts",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-113",
+      "name": "Van Leeuwen",
+      "price": "25–40",
+      "description": "Ice cream; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Coffee / sweets",
+      "earlierVersions": [
+        {
+          "name": "Van Leeuwen",
+          "price": "25–40",
+          "description": "Ice cream; verify tenant",
+          "flag": "U",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Coffee & desserts",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-114",
+      "name": "Uwu",
+      "price": "20–40",
+      "description": "Sweets; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Coffee / sweets",
+      "earlierVersions": [
+        {
+          "name": "Uwu",
+          "price": "20–40",
+          "description": "Asian-inspired sweets; verify",
+          "flag": "U",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Coffee & desserts",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-115",
+      "name": "Cake Culture",
+      "price": "20–40",
+      "description": "Cakes; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Coffee / sweets",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-116",
+      "name": "Collier Candy",
+      "price": "10–30",
+      "description": "Candy; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Coffee / sweets",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-117",
+      "name": "Fred's Meat & Bread",
+      "price": "55–80",
+      "description": "Cheesesteaks",
+      "flag": "R",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "BeltLine / Krog detours",
+      "earlierVersions": [
+        {
+          "name": "Fred's Meat & Bread",
+          "price": "55–80",
+          "description": "Cheesesteaks and burgers",
+          "flag": "R",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "BeltLine / Krog detours",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-118",
+      "name": "Gu's Dumplings",
+      "price": "45–70",
+      "description": "Dumplings",
+      "flag": "R",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "BeltLine / Krog detours",
+      "earlierVersions": [
+        {
+          "name": "Gu's Dumplings",
+          "price": "45–70",
+          "description": "Sichuan dumplings",
+          "flag": "R",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "BeltLine / Krog detours",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-119",
+      "name": "Yalla",
+      "price": "45–65",
+      "description": "Middle Eastern; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "BeltLine / Krog detours",
+      "earlierVersions": [
+        {
+          "name": "Yalla",
+          "price": "45–65",
+          "description": "Middle Eastern wraps; verify",
+          "flag": "U",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "BeltLine / Krog detours",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-120",
+      "name": "Jai Ho",
+      "price": "50–85",
+      "description": "Indian; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "BeltLine / Krog detours",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-121",
+      "name": "Pho Nam",
+      "price": "45–70",
+      "description": "Pho; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "BeltLine / Krog detours",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-122",
+      "name": "Makimono",
+      "price": "50–80",
+      "description": "Sushi; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "BeltLine / Krog detours",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-123",
+      "name": "Recess",
+      "price": "45–70",
+      "description": "Bowls; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "BeltLine / Krog detours",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-124",
+      "name": "Varuni Napoli",
+      "price": "55–85",
+      "description": "Pizza; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "BeltLine / Krog detours",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-125",
+      "name": "Ticonderoga Club",
+      "price": "80–130",
+      "description": "Tavern; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "BeltLine / Krog detours",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-126",
+      "name": "Rina",
+      "price": "55–85",
+      "description": "Israeli food detour",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "BeltLine / Krog detours",
+      "earlierVersions": [
+        {
+          "name": "Rina",
+          "price": "55–85",
+          "description": "Israeli food; detour",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "BeltLine / Krog detours",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-127",
+      "name": "Rreal Tacos",
+      "price": "50–85",
+      "description": "Tacos detour",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "BeltLine / Krog detours",
+      "earlierVersions": [
+        {
+          "name": "Rreal Tacos",
+          "price": "50–85",
+          "description": "Mexican; detour",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "BeltLine / Krog detours",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-128",
+      "name": "Cook Out",
+      "price": "30–45",
+      "description": "Burgers; metro detour",
+      "flag": "R",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Burger / local / seafood detours",
+      "earlierVersions": [
+        {
+          "name": "Cook Out",
+          "price": "30–45",
+          "description": "Burger trays and shakes; metro detour",
+          "flag": "R",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Burger detours",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-129",
+      "name": "NFA Burger",
+      "price": "50–70",
+      "description": "Smashburgers; Dunwoody detour",
+      "flag": "R",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Burger / local / seafood detours",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-130",
+      "name": "Whataburger",
+      "price": "45–65",
+      "description": "Burgers; metro detour",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Burger / local / seafood detours",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-131",
+      "name": "Burger Crush",
+      "price": "45–70",
+      "description": "Burgers; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Burger / local / seafood detours",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-132",
+      "name": "Smiley's Burger Club",
+      "price": "45–70",
+      "description": "Burgers; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Burger / local / seafood detours",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-133",
+      "name": "LOL Burger Bar",
+      "price": "45–70",
+      "description": "Burgers; verify",
+      "flag": "U",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Burger / local / seafood detours",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-134",
+      "name": "Mary Mac's Tea Room",
+      "price": "75–115",
+      "description": "Southern food",
+      "flag": "R",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Burger / local / seafood detours",
+      "earlierVersions": [
+        {
+          "name": "Mary Mac's Tea Room",
+          "price": "75–115",
+          "description": "Historic Southern comfort food",
+          "flag": "R",
+          "area": "Chains & extra detours",
+          "group": "Local & seafood detours",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Mary Mac's Tea Room",
+          "price": "75–115",
+          "description": "Southern comfort food",
+          "flag": "R",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Burger / local / seafood detours",
+          "sourceNode": "7d844a6d-0839-4a03-bf29-e8d56fd39aca"
+        }
+      ]
+    },
+    {
+      "id": "food-135",
+      "name": "The Juicy Crab",
+      "price": "80–150",
+      "description": "Seafood boil detour",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Burger / local / seafood detours",
+      "earlierVersions": [
+        {
+          "name": "The Juicy Crab",
+          "price": "80–150",
+          "description": "Seafood boil; detour",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Local & seafood detours",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-136",
+      "name": "Cap't Loui",
+      "price": "80–150",
+      "description": "Seafood boil detour",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Burger / local / seafood detours",
+      "earlierVersions": [
+        {
+          "name": "Cap't Loui",
+          "price": "80–150",
+          "description": "Seafood boil; detour",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Local & seafood detours",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-137",
+      "name": "Steamhouse Lounge",
+      "price": "70–120",
+      "description": "Seafood detour",
+      "flag": "",
+      "area": "Monday · Zoo / Ponce / BeltLine",
+      "areaIndex": 3,
+      "group": "Burger / local / seafood detours",
+      "earlierVersions": [
+        {
+          "name": "Steamhouse Lounge",
+          "price": "70–120",
+          "description": "Steamed seafood; Midtown",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Local & seafood detours",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Steamhouse Lounge",
+          "price": "70–120",
+          "description": "Seafood; Midtown detour",
+          "flag": "",
+          "area": "Monday · Zoo / Ponce / BeltLine",
+          "group": "Burger & local detours",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        }
+      ]
+    },
+    {
+      "id": "food-138",
+      "name": "Fernbank Bean Sprouts Café",
+      "price": "40–65",
+      "description": "Museum café",
+      "flag": "",
+      "area": "Tuesday · Fernbank / airport",
+      "areaIndex": 4,
+      "group": "Museum / airport",
+      "earlierVersions": [
+        {
+          "name": "Fernbank Bean Sprouts Café",
+          "price": "40–65",
+          "description": "Museum café; verify",
+          "flag": "",
+          "area": "Tuesday · Fernbank / airport",
+          "group": "Museum & airport",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-139",
+      "name": "Grindhouse Airport",
+      "price": "55–85",
+      "description": "Burgers; verify concourse",
+      "flag": "R",
+      "area": "Tuesday · Fernbank / airport",
+      "areaIndex": 4,
+      "group": "Museum / airport",
+      "earlierVersions": [
+        {
+          "name": "Grindhouse Airport",
+          "price": "55–85",
+          "description": "Burgers; concourse verify",
+          "flag": "R",
+          "area": "Tuesday · Fernbank / airport",
+          "group": "Museum & airport",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-140",
+      "name": "Chick-fil-A Airport",
+      "price": "35–50",
+      "description": "Chicken; verify concourse",
+      "flag": "",
+      "area": "Tuesday · Fernbank / airport",
+      "areaIndex": 4,
+      "group": "Museum / airport",
+      "earlierVersions": [
+        {
+          "name": "Chick-fil-A Airport",
+          "price": "35–50",
+          "description": "Chicken; concourse verify",
+          "flag": "",
+          "area": "Tuesday · Fernbank / airport",
+          "group": "Museum & airport",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-141",
+      "name": "Panda Express Airport",
+      "price": "35–55",
+      "description": "Rice and noodles; verify concourse",
+      "flag": "",
+      "area": "Tuesday · Fernbank / airport",
+      "areaIndex": 4,
+      "group": "Museum / airport",
+      "earlierVersions": [
+        {
+          "name": "Panda Express Airport",
+          "price": "35–55",
+          "description": "Rice and noodles; concourse verify",
+          "flag": "",
+          "area": "Tuesday · Fernbank / airport",
+          "group": "Museum & airport",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-142",
+      "name": "Subway Airport",
+      "price": "30–55",
+      "description": "Subs; verify concourse",
+      "flag": "",
+      "area": "Tuesday · Fernbank / airport",
+      "areaIndex": 4,
+      "group": "Museum / airport",
+      "earlierVersions": [
+        {
+          "name": "Subway Airport",
+          "price": "30–55",
+          "description": "Subs; concourse verify",
+          "flag": "",
+          "area": "Tuesday · Fernbank / airport",
+          "group": "Museum & airport",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-143",
+      "name": "Starbucks Airport",
+      "price": "18–35",
+      "description": "Coffee; verify concourse",
+      "flag": "",
+      "area": "Tuesday · Fernbank / airport",
+      "areaIndex": 4,
+      "group": "Museum / airport",
+      "earlierVersions": [
+        {
+          "name": "Starbucks Airport",
+          "price": "18–35",
+          "description": "Coffee and pastries; concourse verify",
+          "flag": "",
+          "area": "Tuesday · Fernbank / airport",
+          "group": "Museum & airport",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Starbucks Airport",
+          "price": "18–35",
+          "description": "Coffee and pastries; verify concourse",
+          "flag": "",
+          "area": "Tuesday · Fernbank / airport",
+          "group": "Museum & airport",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        }
+      ]
+    },
+    {
+      "id": "food-144",
+      "name": "Dunkin' Airport",
+      "price": "15–30",
+      "description": "Coffee and donuts; verify concourse",
+      "flag": "",
+      "area": "Tuesday · Fernbank / airport",
+      "areaIndex": 4,
+      "group": "Museum / airport",
+      "earlierVersions": [
+        {
+          "name": "Dunkin' Airport",
+          "price": "15–30",
+          "description": "Coffee and donuts; concourse verify",
+          "flag": "",
+          "area": "Tuesday · Fernbank / airport",
+          "group": "Museum & airport",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-145",
+      "name": "McDonald's",
+      "price": "25–45",
+      "description": "Burgers",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "McDonald's",
+          "price": "25–45",
+          "description": "Burgers and breakfast",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-146",
+      "name": "Burger King",
+      "price": "30–45",
+      "description": "Burgers",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-147",
+      "name": "Wendy's",
+      "price": "25–45",
+      "description": "Burgers",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-148",
+      "name": "Chick-fil-A",
+      "price": "35–50",
+      "description": "Chicken; closed Sunday",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-149",
+      "name": "Popeyes",
+      "price": "35–55",
+      "description": "Chicken",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Popeyes",
+          "price": "35–55",
+          "description": "Fried chicken",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-150",
+      "name": "Taco Bell",
+      "price": "25–40",
+      "description": "Mexican",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Taco Bell",
+          "price": "25–40",
+          "description": "Mexican fast food",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-151",
+      "name": "Chipotle",
+      "price": "40–60",
+      "description": "Bowls",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Chipotle",
+          "price": "40–60",
+          "description": "Burritos and bowls",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-152",
+      "name": "Zaxby's",
+      "price": "35–55",
+      "description": "Chicken",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Zaxby's",
+          "price": "35–55",
+          "description": "Southern chicken",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-153",
+      "name": "Moe's Southwest Grill",
+      "price": "35–55",
+      "description": "Mexican",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Moe's Southwest Grill",
+          "price": "35–55",
+          "description": "Mexican bowls",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-154",
+      "name": "Five Guys",
+      "price": "55–85",
+      "description": "Burgers",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-155",
+      "name": "Checkers",
+      "price": "25–45",
+      "description": "Burgers",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Checkers",
+          "price": "25–45",
+          "description": "Burgers and fries",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-156",
+      "name": "Krystal",
+      "price": "25–40",
+      "description": "Sliders",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Krystal",
+          "price": "25–40",
+          "description": "Southern sliders",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-157",
+      "name": "Dairy Queen",
+      "price": "30–50",
+      "description": "Ice cream",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Dairy Queen",
+          "price": "30–50",
+          "description": "Ice cream and burgers",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-158",
+      "name": "Culver's",
+      "price": "40–60",
+      "description": "Burgers",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Culver's",
+          "price": "40–60",
+          "description": "ButterBurgers",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-159",
+      "name": "Hardee's",
+      "price": "35–55",
+      "description": "Burgers",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Hardee's",
+          "price": "35–55",
+          "description": "Burgers and biscuits",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-160",
+      "name": "Sonic",
+      "price": "30–50",
+      "description": "Burgers",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Sonic",
+          "price": "30–50",
+          "description": "Burgers and slushes",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-161",
+      "name": "Freddy's",
+      "price": "40–60",
+      "description": "Steakburgers",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-162",
+      "name": "Raising Cane's",
+      "price": "40–60",
+      "description": "Chicken",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Raising Cane's",
+          "price": "40–60",
+          "description": "Chicken fingers",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-163",
+      "name": "Bojangles",
+      "price": "35–55",
+      "description": "Chicken",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Bojangles",
+          "price": "35–55",
+          "description": "Chicken and biscuits",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-164",
+      "name": "KFC",
+      "price": "35–55",
+      "description": "Chicken",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "KFC",
+          "price": "35–55",
+          "description": "Fried chicken",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-165",
+      "name": "Church's Texas Chicken",
+      "price": "35–55",
+      "description": "Chicken",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Church's Texas Chicken",
+          "price": "35–55",
+          "description": "Fried chicken",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-166",
+      "name": "Qdoba",
+      "price": "40–60",
+      "description": "Mexican",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Qdoba",
+          "price": "40–60",
+          "description": "Mexican bowls",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-167",
+      "name": "CAVA",
+      "price": "45–65",
+      "description": "Mediterranean",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "CAVA",
+          "price": "45–65",
+          "description": "Mediterranean bowls",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-168",
+      "name": "Willy's Mexicana Grill",
+      "price": "35–55",
+      "description": "Mexican",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Willy's Mexicana Grill",
+          "price": "35–55",
+          "description": "Atlanta-area Mexican fast casual",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Willy's Mexicana Grill",
+          "price": "35–55",
+          "description": "Mexican fast casual",
+          "flag": "",
+          "area": "Additional chains",
+          "group": "Fast food & casual chains",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        }
+      ]
+    },
+    {
+      "id": "food-169",
+      "name": "Gusto!",
+      "price": "45–60",
+      "description": "Bowls",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Gusto!",
+          "price": "45–60",
+          "description": "Atlanta bowls and wraps",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Gusto!",
+          "price": "45–60",
+          "description": "Bowls and wraps",
+          "flag": "",
+          "area": "Additional chains",
+          "group": "Fast food & casual chains",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        }
+      ]
+    },
+    {
+      "id": "food-170",
+      "name": "Jersey Mike's",
+      "price": "40–65",
+      "description": "Subs",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-171",
+      "name": "Jimmy John's",
+      "price": "35–55",
+      "description": "Sandwiches",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-172",
+      "name": "Firehouse Subs",
+      "price": "40–60",
+      "description": "Subs",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Firehouse Subs",
+          "price": "40–60",
+          "description": "Hot subs",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-173",
+      "name": "Potbelly",
+      "price": "40–65",
+      "description": "Sandwiches",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Potbelly",
+          "price": "40–65",
+          "description": "Toasted sandwiches",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-174",
+      "name": "Panera Bread",
+      "price": "45–70",
+      "description": "Bakery café",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": []
+    },
+    {
+      "id": "food-175",
+      "name": "Dunkin'",
+      "price": "20–40",
+      "description": "Coffee",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Dunkin'",
+          "price": "20–40",
+          "description": "Coffee and donuts",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-176",
+      "name": "Starbucks",
+      "price": "35–60",
+      "description": "Coffee",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Starbucks",
+          "price": "35–60",
+          "description": "Coffee and snacks",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-177",
+      "name": "Einstein Bros. Bagels",
+      "price": "35–55",
+      "description": "Bagels",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Einstein Bros. Bagels",
+          "price": "35–55",
+          "description": "Bagels and coffee",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-178",
+      "name": "Subway",
+      "price": "30–55",
+      "description": "Subs",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Subway",
+          "price": "30–55",
+          "description": "Sub sandwiches",
+          "flag": "",
+          "area": "Saturday · Atlantic Station",
+          "group": "Meals",
+          "sourceNode": "40a6c786-ca5b-4c22-aea6-acaf4a019c98"
+        }
+      ]
+    },
+    {
+      "id": "food-179",
+      "name": "Panda Express",
+      "price": "35–55",
+      "description": "Rice and noodles",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Panda Express",
+          "price": "50–75",
+          "description": "Rice and noodles",
+          "flag": "",
+          "area": "Sunday · Six Flags / Austell",
+          "group": "Park meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        }
+      ]
+    },
+    {
+      "id": "food-180",
+      "name": "Baja Fresh",
+      "price": "35–55",
+      "description": "Mexican",
+      "flag": "",
+      "area": "Additional chains",
+      "areaIndex": 5,
+      "group": "Fast food / casual",
+      "earlierVersions": [
+        {
+          "name": "Baja Fresh",
+          "price": "35–55",
+          "description": "Mexican fast casual; branch verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Meals",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Baja Fresh",
+          "price": "35–55",
+          "description": "Mexican fast casual",
+          "flag": "",
+          "area": "Chains & extra detours",
+          "group": "Chains",
+          "sourceNode": "0417af04-8090-42e6-8d24-1e56c8573301"
+        },
+        {
+          "name": "Baja Fresh",
+          "price": "35–55",
+          "description": "Mexican fast casual; verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / Dinner",
+          "sourceNode": "9446d6fd-0d29-48b1-b455-a498049f9355"
+        },
+        {
+          "name": "Baja Fresh",
+          "price": "35–55",
+          "description": "Mexican fast casual; verify branch",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / Dinner",
+          "sourceNode": "7d844a6d-0839-4a03-bf29-e8d56fd39aca"
+        },
+        {
+          "name": "Baja Fresh",
+          "price": "35–55",
+          "description": "Mexican; verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / Dinner",
+          "sourceNode": "94849f68-8d28-4698-8b67-ec376bd32582"
+        },
+        {
+          "name": "Baja Fresh",
+          "price": "35–55",
+          "description": "Mexican bowls and burritos; verify",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / dinner",
+          "sourceNode": "40a6c786-ca5b-4c22-aea6-acaf4a019c98"
+        },
+        {
+          "name": "Baja Fresh",
+          "price": "35–55",
+          "description": "Burritos and bowls; verify branch",
+          "flag": "U",
+          "area": "Friday · Downtown",
+          "group": "Lunch / dinner",
+          "sourceNode": "4d489782-e738-4bb8-adeb-3cab2a0e7ad4"
+        }
+      ]
+    }
+  ],
+  "hotel": {
+    "name": "SpringHill Suites Atlanta Downtown",
+    "address": "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
+    "nights": 4,
+    "breakfast": "Breakfast included",
+    "cash": 136.34,
+    "miles": 23096
+  },
+  "mapPoints": [
+    {
+      "id": "h",
+      "name": "SpringHill Suites Atlanta Downtown",
+      "address": "239 Ivan Allen Jr Blvd NW, Atlanta, Georgia, USA",
+      "icon": "🏨"
+    },
+    {
+      "id": "a",
+      "name": "Georgia Aquarium",
+      "address": "225 Baker St NW, Atlanta, Georgia, USA",
+      "icon": "🐠"
+    },
+    {
+      "id": "c",
+      "name": "World of Coca-Cola",
+      "address": "121 Baker St NW, Atlanta, Georgia, USA",
+      "icon": "🥤"
+    },
+    {
+      "id": "r",
+      "name": "National Center for Civil and Human Rights",
+      "address": "100 Ivan Allen Jr Blvd NW, Atlanta, Georgia, USA",
+      "icon": "🏛️"
+    },
+    {
+      "id": "s",
+      "name": "SkyView Atlanta",
+      "address": "168 Luckie St NW, Atlanta, Georgia, USA",
+      "icon": "🎡"
+    },
+    {
+      "id": "as",
+      "name": "Atlantic Station",
+      "address": "1380 Atlantic Dr NW, Atlanta, Georgia, USA",
+      "icon": "🛍️"
+    },
+    {
+      "id": "sf",
+      "name": "Six Flags Over Georgia",
+      "address": "275 Riverside Pkwy, Austell, Georgia, USA",
+      "icon": "🎢"
+    },
+    {
+      "id": "z",
+      "name": "Zoo Atlanta",
+      "address": "800 Cherokee Ave SE, Atlanta, Georgia, USA",
+      "icon": "🐼"
+    },
+    {
+      "id": "p",
+      "name": "Ponce City Market",
+      "address": "675 Ponce De Leon Ave NE, Atlanta, Georgia, USA",
+      "icon": "🍽️"
+    },
+    {
+      "id": "f",
+      "name": "Fernbank Museum",
+      "address": "767 Clifton Rd NE, Atlanta, Georgia, USA",
+      "icon": "🦕"
+    },
+    {
+      "id": "g",
+      "name": "Atlanta Botanical Garden",
+      "address": "1345 Piedmont Ave NE, Atlanta, Georgia, USA",
+      "icon": "✨"
+    },
+    {
+      "id": "b",
+      "name": "The Battery Atlanta",
+      "address": "800 Battery Ave SE, Atlanta, Georgia, USA",
+      "icon": "🎶"
+    },
+    {
+      "id": "sm",
+      "name": "Stone Mountain Park",
+      "address": "1000 Robert E Lee Blvd, Stone Mountain, Georgia, USA",
+      "icon": "🎄"
+    },
+    {
+      "id": "l",
+      "name": "Lights of Life",
+      "address": "1269 Barclay Cir SE, Marietta, Georgia, USA",
+      "icon": "✨"
+    }
+  ],
+  "flights": [
+    {
+      "day": "Friday · Dec 25",
+      "from": "FLL",
+      "to": "ATL",
+      "departure": "5:30 AM",
+      "arrival": "7:36 AM",
+      "miles": 13592
+    },
+    {
+      "day": "Tuesday · Dec 29",
+      "from": "ATL",
+      "to": "FLL",
+      "departure": "8:43 PM",
+      "arrival": "10:45 PM",
+      "miles": 20392
+    }
+  ],
+  "transportDays": [
+    [
+      "Friday",
+      80.9,
+      "Doral → FLL reserved Uber $45.97; ATL → hotel reserved Uber $34.93; Downtown walking"
+    ],
+    [
+      "Saturday",
+      20,
+      "Downtown walking; Atlantic Station transit"
+    ],
+    [
+      "Sunday",
+      90,
+      "Six Flags rideshare round trip"
+    ],
+    [
+      "Monday",
+      55,
+      "Hotel → Zoo → Ponce → hotel rideshares"
+    ],
+    [
+      "Tuesday",
+      120,
+      "Fernbank round trip ~$60; MARTA to ATL ~$10; FLL → Doral ~$50"
+    ]
+  ],
+  "transportNote": "MARTA working estimate $2.50/person/ride. Hotel valet estimate $55/night × 4 = $220 before rental, fuel and other parking. Economy Six Flags transit remains unverified.",
+  "audit": [
+    "CityPASS: Your five selected attractions are eligible. The pass allows five choices from six attractions, with nine days to use them.",
+    "Fernbank: December 29 falls within its published December 26–30 extended holiday hours of 10 AM–8 PM. Your 10 AM–1 PM visit fits.",
+    "Six Flags: Holiday in the Park is advertised for select dates through January 3, with a nightly 5:30 PM tree lighting and seasonal food. The specific December 27 operating hours still need checking.",
+    "Restaurants: The verified locations include Atlanta Breakfast Club beside the Aquarium, The Varsity on North Avenue, and Botiwalla and H&F Burger inside Ponce City Market. Botiwalla's listed holiday exceptions do not affect the planned Monday visit."
+  ],
+  "auditDate": "December 13, 2026",
+  "gardenNote": "Garden Lights is confirmed for Nov 14, 2026–Jan 10, 2027. Its previous $79.80 family allowance is retained, but current reporting shows higher peak-night general admission; the allowance is not a verified Dec 25–29 ticket price.",
+  "featured": [
+    {
+      "name": "Atlanta Breakfast Club",
+      "description": "Chicken and waffles, peach cobbler French toast and Southern breakfast favorites. Across from the Aquarium.",
+      "price": "75–110",
+      "convenience": "Excellent · near hotel",
+      "note": "Christmas hours verify",
+      "address": "249 Ivan Allen Jr Blvd NW, Atlanta, GA",
+      "menu": "https://www.theatlbreakfastclub.com/menu"
+    },
+    {
+      "name": "The Varsity",
+      "description": "Chili dogs, onion rings and Frosted Orange. This original location is not inside Atlantic Station.",
+      "price": "35–55",
+      "convenience": "North Avenue detour",
+      "note": "North Avenue detour",
+      "address": "61 North Ave NW, Atlanta, GA",
+      "menu": "https://www.thevarsity.com/"
+    },
+    {
+      "name": "Botiwalla",
+      "description": "Grilled meats and Indian street-food rolls. Casual counter service inside Ponce City Market.",
+      "price": "45–65",
+      "convenience": "At Ponce",
+      "note": "Ponce City Market",
+      "address": "Botiwalla Ponce City Market, Atlanta, GA",
+      "menu": "https://www.botiwalla.com/"
+    },
+    {
+      "name": "H&F Burger",
+      "description": "Signature double cheeseburgers and fries at the Central Food Hall.",
+      "price": "55–85",
+      "convenience": "At Ponce",
+      "note": "Ponce food hall",
+      "address": "H&F Burger Ponce City Market, Atlanta, GA",
+      "menu": "https://hfburger.com/ponce-city-market-food-drink"
+    },
+    {
+      "name": "Fred's Meat & Bread",
+      "description": "Cheesesteaks, burgers and hand-cut fries at Krog Street Market.",
+      "price": "55–80",
+      "convenience": "Detour",
+      "note": "Krog Market detour",
+      "address": "Fred's Meat & Bread Krog Street Market, Atlanta, GA",
+      "menu": "https://www.fredsmeatandbread.com/"
+    }
+  ],
+  "retainedCandidates": [],
+  "mealPolicy": "One fast-food meal and one other option per day, plus snacks, drinks and desserts. Retain all directory candidates; wings and pizza are not preferred meal choices."
+}

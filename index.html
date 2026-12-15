@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#191919">
+  <meta name="description" content="Atlanta Christmas 2026 family itinerary, restaurant directory, transportation, payment ledger and preparation checklist.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./accessibility.css">
+  <title>Atlanta Christmas 2026 · Family trip</title>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to trip content</a>
+  <header class="app-header">
+    <div class="eyebrow">DEC 25–29, 2026 · FAMILY OF FOUR</div>
+    <div class="heading-row"><h1>Atlanta Christmas</h1><span class="season" aria-hidden="true">✦</span></div>
+    <p class="subtitle">Five days. One family adventure.</p>
+    <div class="header-actions"><button id="context-open">Copy trip update</button><button id="offline">Save offline</button></div>
+    <div class="status-line"><span id="connection">Checking connection</span><span id="save-state">Loading original plan</span></div>
+    <label class="section-label" for="section">Master navigation · <span id="section-count">8 sections</span></label>
+    <select id="section" aria-label="Trip section" disabled><option>Loading recovered master…</option></select>
+  </header>
+  <main id="content" aria-live="off"><p class="loading">Opening the recovered master plan…</p></main>
+  <nav class="quick-nav" aria-label="Quick trip navigation">
+    <button data-section="0"><span aria-hidden="true">⌂</span>Overview</button>
+    <button data-section="1"><span aria-hidden="true">▤</span>Days</button>
+    <button data-section="3"><span aria-hidden="true">♧</span>Food</button>
+    <button data-section="5"><span aria-hidden="true">＄</span>Budget</button>
+    <button id="more"><span aria-hidden="true">☰</span>Sections</button>
+  </nav>
+  <footer><p>Recovered master · audit dated December 13, 2026</p><p>Historical estimates are preserved. Holiday hours, branch locations and payment statuses marked “Verify” still need confirmation.</p><div class="footer-actions"><button id="export">Export progress</button><label class="button" for="import">Import progress</label><input id="import" type="file" accept="application/json" hidden><button id="print">Print this section</button></div></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="context-dialog" aria-labelledby="context-title">
+    <div class="heading-row"><h2 id="context-title">Your trip update</h2><button id="context-close" aria-label="Close trip update">Close</button></div>
+    <p>Paste this into your Atlanta ChatGPT conversation, then ask your question. Changes in this app aren’t automatically visible in chat.</p>
+    <label for="location">Where are you now? <span class="muted">Optional</span></label>
+    <input id="location" maxlength="500" placeholder="For example: leaving the Aquarium">
+    <label for="trip-notes">What should ChatGPT know? <span class="muted">Optional</span></label>
+    <textarea id="trip-notes" maxlength="20000" rows="3" placeholder="For example: hungry, walking, $60 meal limit"></textarea>
+    <button id="copy-context" class="primary">Copy update for ChatGPT</button>
+    <label for="context-text">Current itinerary and budget context</label><textarea id="context-text" rows="10" readonly></textarea>
+    <p class="muted">Saved on this browser. Export progress to keep another copy or move to another device.</p>
+  </dialog>
+  <noscript><p>This planner needs JavaScript for its itinerary, searches and interactive budget. Enable JavaScript in your browser.</p></noscript>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

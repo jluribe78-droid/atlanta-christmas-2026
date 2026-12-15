@@ -1,0 +1,17 @@
+{
+  "version": "80c2ec4d4cc1",
+  "files": [
+    ".nojekyll",
+    "index.html",
+    "app.js",
+    "model.js",
+    "styles.css",
+    "accessibility.css",
+    "manifest.webmanifest",
+    "assets/icon.svg",
+    "assets/icon-192.png",
+    "assets/icon-512.png",
+    "data/trip.json",
+    "data/photos.json"
+  ]
+}
