@@ -1,4 +1,4 @@
-const VERSION='80c2ec4d4cc1';
+const VERSION='mobile-stacking-v2-20261216';
 const SHELL='atlanta-shell-'+VERSION;
 const FULL='atlanta-full-'+VERSION;
 const SHELL_FILES=['./','./index.html','./app.js','./model.js','./styles.css','./accessibility.css','./data/trip.json','./data/photos.json','./manifest.webmanifest','./assets/icon-192.png','./assets/icon-512.png','./asset-manifest.json'];
