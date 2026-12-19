@@ -95,10 +95,10 @@ function daySupport(d){
 function scheduleItem(time,stop,i){
  const t=stop.toLowerCase();
  const [kind,symbol]=/rideshare|transfer|uber|leave for atl|return to hotel|back to hotel/.test(t)?['Travel','↗']:/breakfast|lunch|dinner/.test(t)?['Meal','◷']:/snack|warm drink/.test(t)?['Snack & break','◷']:/rest|relax|flexible|browsing|stroll/.test(t)?['Flexible time','◇']:/checkout|luggage|flight|frontier|arrive atl|arrive fll/.test(t)?['Trip logistics','→']:['Activity','●'];
- const sentences=stop.match(/[^.!?]+[.!?]?(?:\s|$)/g)||[stop];
+ const sentences=stop.split(/;\s*|(?<=[.!?])\s+/).filter(Boolean);
  const title=sentences.shift().trim();
  const meal=mealContext(time,stop);
- return `<li class="schedule-item" data-kind="${esc(kind)}"><div class="schedule-top"><span class="schedule-symbol" aria-hidden="true">${symbol}</span><time>${esc(time)}</time><span class="schedule-kind">${kind}</span></div><h4>${esc(title)}</h4>${sentences.length?`<ul class="schedule-notes">${sentences.map(x=>`<li>${esc(x.trim())}</li>`).join('')}</ul>`:''}${meal?`<details class="schedule-dining"><summary>${meal.includes('meal-choice')?'View nearby dining options':'Breakfast details'}</summary>${meal}</details>`:''}</li>`;
+ return `<li class="schedule-item" data-kind="${esc(kind)}"><div class="schedule-top"><span class="schedule-symbol" aria-hidden="true">${symbol}</span><time>${esc(time)}</time><span class="schedule-kind">${kind}</span></div><ul class="schedule-content"><li><h4>${esc(title)}</h4></li>${sentences.map(x=>`<li>${esc(x.trim())}</li>`).join('')}</ul>${meal?`<details class="schedule-dining"><summary>${meal.includes('meal-choice')?'View nearby dining options':'Breakfast details'}</summary>${meal}</details>`:''}</li>`;
 }
 function dayView(){
   const d=data.days[state.day];

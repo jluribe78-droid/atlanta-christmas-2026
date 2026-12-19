@@ -4,6 +4,10 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 @media print{body{padding-bottom:0}}
 
 /* Shared card rhythm and predictable photo-card action alignment. */
+.schedule-content{list-style-type:disc!important;padding-left:22px;margin:0;display:block}
+.schedule-content>li{display:list-item!important;padding-left:4px;margin:10px 0;color:var(--muted);line-height:1.6}
+.schedule-content>li:first-child{color:var(--fg)}
+.schedule-content h4{display:inline;font-size:1rem;font-weight:600;line-height:1.6}
 .duration-bullets{list-style:disc!important;display:block;margin:12px 0 0;padding-left:22px}
 .duration-bullets>li{display:list-item!important;padding:0 0 0 4px;margin:10px 0;line-height:1.6}
 .day-scan{display:flex;flex-wrap:wrap;gap:8px 16px;margin:16px 0 24px;color:var(--muted);font-size:.875rem}
