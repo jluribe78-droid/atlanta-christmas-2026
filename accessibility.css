@@ -4,6 +4,18 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 @media print{body{padding-bottom:0}}
 
 /* Shared card rhythm and predictable photo-card action alignment. */
+.meal-context{margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.meal-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin:16px 0}
+.meal-choice{margin:0!important}.meal-choice .card-body{padding:16px;gap:12px}.meal-choice figure{margin:0}.meal-choice p{margin:0}
+.meal-note{margin:12px 0 0;color:var(--muted);font-size:.875rem}
+.timeline>li{grid-template-columns:minmax(0,1fr)}
+.travel-heading{display:flex;align-items:flex-start;gap:12px;margin-bottom:20px}
+.leg-number{display:flex;align-items:center;justify-content:center;flex:none;width:36px;height:36px;border-radius:50%;background:var(--raised);font-variant-numeric:tabular-nums}
+.travel-heading h4{margin:4px 0 0}.travel-route{display:grid;gap:16px;margin-bottom:20px}.travel-route small,.travel-route strong{display:block}.travel-route strong{font-weight:500;overflow-wrap:anywhere}
+.travel-duration{background:var(--raised);padding:16px;border-radius:12px;margin:16px 0}.travel-duration small,.travel-duration strong{display:block}.travel-duration strong{margin-top:6px;line-height:1.5}
+.travel-parts{padding-left:20px;margin:12px 0 20px}.travel-parts li{margin:8px 0}
+.travel-steps ol{padding-left:24px;margin:12px 0 20px}.travel-steps li{padding:0 0 12px 4px;line-height:1.6}.travel-card>.note:last-child{margin:12px 0 0}
+@media(max-width:640px){.meal-options{grid-template-columns:minmax(0,1fr)}.meal-context>button{width:100%;white-space:normal}.travel-card{padding:20px}.travel-heading{gap:12px}.travel-card .links{margin-top:20px}}
 .cards{align-items:stretch}
 .photo-card>figure{margin:0;width:100%;flex:none}
 .card-photo,.hero-photo{height:auto;aspect-ratio:16/9;object-fit:cover}
