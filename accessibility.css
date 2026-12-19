@@ -4,6 +4,36 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 @media print{body{padding-bottom:0}}
 
 /* Shared card rhythm and predictable photo-card action alignment. */
+.duration-bullets{list-style:disc!important;display:block;margin:12px 0 0;padding-left:22px}
+.duration-bullets>li{display:list-item!important;padding:0 0 0 4px;margin:10px 0;line-height:1.6}
+.day-scan{display:flex;flex-wrap:wrap;gap:8px 16px;margin:16px 0 24px;color:var(--muted);font-size:.875rem}
+.schedule-list{list-style:none;padding:0;margin:24px 0;display:grid;gap:16px}
+.schedule-list{counter-reset:schedule-step}
+.schedule-list>.schedule-item{counter-increment:schedule-step}
+.schedule-list>.schedule-item::before{content:counter(schedule-step) ".";display:block;color:var(--muted);font-size:.875rem;font-weight:650;margin-bottom:10px;font-variant-numeric:tabular-nums}
+.schedule-item{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--surface);min-width:0}
+.schedule-top{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.schedule-top time{font-weight:650;font-variant-numeric:tabular-nums;color:var(--fg);font-size:1rem}
+.schedule-symbol{width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;background:var(--raised);color:var(--blue);flex:none}
+.schedule-kind{font-size:.75rem;color:var(--muted);margin-left:auto}
+.schedule-item[data-kind="Meal"] .schedule-symbol,.schedule-item[data-kind="Snack & break"] .schedule-symbol{color:var(--orange)}
+.schedule-item[data-kind="Flexible time"] .schedule-symbol{color:var(--green)}
+.schedule-item h4{font-size:1.05rem;line-height:1.5;margin:0}
+.schedule-notes{padding-left:20px;margin:12px 0 0;color:var(--muted)}
+.schedule-notes li{padding-left:2px;margin:8px 0;line-height:1.6}
+.schedule-dining{margin:16px 0 0;border-top:1px solid var(--line)}
+.schedule-dining>summary{padding:14px 0 0;min-height:48px;font-weight:500}
+.schedule-dining .meal-context{border-top:0;padding-top:0;margin-top:16px}
+.travel-card{background:var(--surface)}
+.travel-heading small{display:block;color:var(--blue);font-weight:500}
+.travel-route{padding-left:16px;border-left:2px solid var(--line)}
+.travel-route small{text-transform:uppercase;letter-spacing:.06em;font-size:.75rem;margin-bottom:4px}
+.travel-steps{border-top:1px solid var(--line);margin-top:20px}
+.travel-steps>summary{min-height:48px;padding:12px 0;font-weight:500}
+.travel-card .links>a:not(.primary){font-size:.875rem}
+.filters[aria-label="Restaurant filter"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.filters[aria-label="Restaurant filter"] button{min-height:46px;white-space:nowrap}
+@media(max-width:640px){.schedule-item{padding:16px}.schedule-kind{margin-left:0}.schedule-top{gap:8px}.schedule-list{gap:16px}.schedule-dining .card-body{padding:16px}.schedule-dining .links>a{min-height:48px}.schedule-dining .photo-credit{padding:8px 12px}.schedule-notes{font-size:.9375rem}}
 .meal-context{margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
 .meal-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin:16px 0}
 .meal-choice{margin:0!important}.meal-choice .card-body{padding:16px;gap:12px}.meal-choice figure{margin:0}.meal-choice p{margin:0}
