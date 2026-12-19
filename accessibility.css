@@ -4,8 +4,16 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 @media print{body{padding-bottom:0}}
 
 /* Shared card rhythm and predictable photo-card action alignment. */
+.app-tools{margin:16px 0}
+.app-tools>summary{display:list-item;width:fit-content;min-height:44px;padding:10px 16px;border:1px solid var(--line);border-radius:12px;font-weight:500}
+.app-tools[open]{padding-bottom:12px;border-bottom:1px solid var(--line)}
+.app-tools .header-actions{margin:12px 0}.app-tools .note{margin-bottom:0}
+.schedule-content{list-style:none!important;padding-left:0!important}
+.schedule-content>li{display:flex!important;gap:10px;align-items:baseline;padding-left:0!important}
+.schedule-content>li::before{content:"•";display:inline-block;flex:none;color:var(--muted)}
+.schedule-content>li>h4{min-width:0}
 .schedule-content{list-style-type:disc!important;padding-left:22px;margin:0;display:block}
-.schedule-content>li{display:list-item!important;padding-left:4px;margin:10px 0;color:var(--muted);line-height:1.6}
+.schedule-content>li{display:flex!important;padding-left:4px;margin:10px 0;color:var(--muted);line-height:1.6}
 .schedule-content>li:first-child{color:var(--fg)}
 .schedule-content h4{display:inline;font-size:1rem;font-weight:600;line-height:1.6}
 .duration-bullets{list-style:disc!important;display:block;margin:12px 0 0;padding-left:22px}
