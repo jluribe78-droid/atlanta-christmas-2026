@@ -19,6 +19,41 @@
       "food": 120,
       "stops": [
         [
+          "7:36 AM",
+          "Arrive ATL; allow airport exit and reserved Uber pickup."
+        ],
+        [
+          "8:30–10 AM",
+          "Transfer to hotel, luggage drop and breakfast nearby. Breakfast before check-in requires hotel approval; weekday buffet ends 9:30 AM."
+        ],
+        [
+          "10–11 AM",
+          "Rest or easy downtown stroll; room availability is not guaranteed."
+        ],
+        [
+          "11–11:45 AM",
+          "Early lunch near Aquarium; confirm Christmas opening before walking."
+        ],
+        [
+          "Noon–3:30 PM",
+          "Georgia Aquarium; take a snack and seated break inside."
+        ],
+        [
+          "3:30–5 PM",
+          "Centennial Olympic Park or hotel rest; choose based on energy and weather."
+        ],
+        [
+          "5:30–6:30 PM",
+          "Downtown dinner; choose an open nearby restaurant."
+        ],
+        [
+          "Around 7 PM",
+          "SkyView if operating and everyone has energy; otherwise return to hotel."
+        ]
+      ],
+      "note": "Aquarium Christmas hours reported as noon–6 PM; confirm the date-specific official schedule. Christmas restaurant hours unverified. Updated Dec19: all travel times/distances are planning estimates, not live route measurements. Use linked Maps for current routing; verify holiday hours and ticket slots. Meals/snacks share the existing daily food allowance. Optional shopping is not added to the budget.",
+      "originalStops": [
+        [
           "5:30 AM",
           "Frontier FLL → ATL departure"
         ],
@@ -51,13 +86,115 @@
           "Return to hotel"
         ]
       ],
-      "note": "Aquarium Christmas hours reported as noon–6 PM; confirm the date-specific official schedule. Christmas restaurant hours unverified."
+      "travel": [
+        [
+          "ATL Airport Domestic Terminal, Atlanta, GA",
+          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
+          "driving",
+          "Reserved Uber · approximately 12–15 miles",
+          "25–45 min driving + 15–30 min pickup/airport walking; allow 60–90 min total after landing.",
+          "Follow ATL signs to the app-designated rideshare pickup; confirm terminal and pickup zone in Uber. Reserved fare in ledger: $34.93."
+        ],
+        [
+          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
+          "Georgia Aquarium, Atlanta, GA",
+          "walking",
+          "Hotel to Aquarium · approximately 0.3–0.5 mile",
+          "8–12 min walking; allow 15–30 min extra for admission.",
+          "Use the pedestrian route and designated crossings."
+        ],
+        [
+          "Georgia Aquarium, Atlanta, GA",
+          "Centennial Olympic Park, Atlanta, GA",
+          "walking",
+          "Aquarium to park · approximately 0.3–0.5 mile",
+          "8–12 min walking.",
+          "Optional if tired; return directly to hotel instead."
+        ],
+        [
+          "Centennial Olympic Park, Atlanta, GA",
+          "SkyView Atlanta, Atlanta, GA",
+          "walking",
+          "Park to SkyView · approximately 0.2–0.4 mile",
+          "5–10 min walking.",
+          "Dinner route depends on chosen restaurant; do not assume zero travel time."
+        ],
+        [
+          "SkyView Atlanta, Atlanta, GA",
+          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
+          "walking",
+          "SkyView to hotel · approximately 0.7–0.9 mile",
+          "15–20 min walking.",
+          "Use rideshare if cold or exhausted; fare would be additional to walking plan."
+        ]
+      ],
+      "nearby": [
+        [
+          "Downtown essentials",
+          "Hotel lobby market",
+          "0 min; limited selection, prices may be higher. Ask reception for the closest currently open pharmacy. Christmas hours vary.",
+          "Snacks / supplies as purchased"
+        ],
+        [
+          "Indoor rest backup",
+          "SpringHill Suites Atlanta Downtown",
+          "Return to hotel lobby or room once available; choose this over another paid attraction when tired.",
+          "No extra attraction admission"
+        ]
+      ]
     },
     {
       "date": "Sat · Dec 26",
       "title": "Coca-Cola, Civil Rights & Atlantic Station",
       "food": 130,
       "stops": [
+        [
+          "8–9 AM",
+          "Hotel breakfast; weekend service ends 10 AM."
+        ],
+        [
+          "9:30–10 AM",
+          "Walk to World of Coca-Cola; allow entry queue."
+        ],
+        [
+          "10 AM–noon",
+          "World of Coca-Cola"
+        ],
+        [
+          "Noon–1 PM",
+          "Lunch in the same downtown cluster; avoid a cross-city restaurant trip."
+        ],
+        [
+          "1:15–3:15 PM",
+          "National Center for Civil and Human Rights; confirm reservation and holiday hours."
+        ],
+        [
+          "3:15–4 PM",
+          "Snack, bathroom and seated break."
+        ],
+        [
+          "4–5 PM",
+          "Transfer to Atlantic Station; MARTA plus shuttle or rideshare."
+        ],
+        [
+          "5–6 PM",
+          "Shopping; Target essentials stop if needed."
+        ],
+        [
+          "6–7 PM",
+          "Dinner at Atlantic Station."
+        ],
+        [
+          "7–8 PM",
+          "Optional skating or holiday browsing; Regal movie is a paid indoor alternative, not an extra scheduled stop."
+        ],
+        [
+          "8–9 PM",
+          "Return to hotel; allow 45–60 minutes by transit."
+        ]
+      ],
+      "note": "Verify skating availability and Civil Rights Center holiday hours. Updated Dec19: all travel times/distances are planning estimates, not live route measurements. Use linked Maps for current routing; verify holiday hours and ticket slots. Meals/snacks share the existing daily food allowance. Optional shopping is not added to the budget.",
+      "originalStops": [
         [
           "Morning",
           "Hotel breakfast"
@@ -87,13 +224,101 @@
           "Return to hotel"
         ]
       ],
-      "note": "Verify skating availability and Civil Rights Center holiday hours."
+      "travel": [
+        [
+          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
+          "World of Coca-Cola, Atlanta, GA",
+          "walking",
+          "Hotel to Coca-Cola · approximately 0.4–0.6 mile",
+          "10–15 min walking.",
+          "Allow ticket/security time separately."
+        ],
+        [
+          "World of Coca-Cola, Atlanta, GA",
+          "National Center for Civil and Human Rights, Atlanta, GA",
+          "walking",
+          "Coca-Cola to Civil Rights · approximately 0.1–0.2 mile",
+          "3–5 min direct walking; lunch detour is additional.",
+          "Keep lunch in the same cluster."
+        ],
+        [
+          "National Center for Civil and Human Rights, Atlanta, GA",
+          "Atlantic Station, Atlanta, GA",
+          "transit",
+          "Downtown to Atlantic Station · MARTA + free shuttle",
+          "45–60 min total: station walk 15–20, train about 10, plus waits/shuttle/final walk.",
+          "Walk to Civic Center; take a northbound Red/Gold train to Arts Center; follow signs to the free Atlantic Station shuttle. Check live departures and holiday service. Budget working fare $10 for four one-way, fare media extra if applicable."
+        ],
+        [
+          "Atlantic Station, Atlanta, GA",
+          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
+          "transit",
+          "Atlantic Station to hotel · MARTA + shuttle",
+          "45–60 min total; rideshare backup about 15–25 min drive plus 5–15 min pickup.",
+          "Return shuttle to Arts Center; southbound Red/Gold train to Civic Center; walk to hotel. Check last shuttle and service alerts before evening activities. Original Saturday transport allowance $20 covers four return rail fares at the working $2.50 fare, not an Uber backup."
+        ]
+      ],
+      "nearby": [
+        [
+          "Target + CVS + Starbucks",
+          "Target, 375 18th St NW, Atlanta, GA",
+          "From central Atlantic Station: approximately 0.3–0.5 mile / 7–12 min walk. Target is closed Christmas Day; pharmacy and cafe have separate hours. Confirm Dec26 hours in Maps.",
+          "Essentials as purchased"
+        ],
+        [
+          "Regal movie backup",
+          "Regal Atlantic Station, Atlanta, GA",
+          "Within Atlantic Station: approximately 0.1–0.3 mile / 3–8 min walk from central shops. Select a showing instead of skating, not in addition.",
+          "Paid; check showing price; optional $70 movie allowance remains unselected"
+        ],
+        [
+          "Grocery alternative, extra detour",
+          "Publix, 950 W Peachtree St NW, Atlanta, GA",
+          "Near Midtown MARTA, not a short walk from the downtown hotel; approximately 3–7 min from Midtown station. Use only if already passing through. Atlantic Station Publix is closed.",
+          "Groceries as purchased"
+        ]
+      ]
     },
     {
       "date": "Sun · Dec 27",
       "title": "Six Flags Holiday in the Park",
       "food": 140,
       "stops": [
+        [
+          "8:30–9:30 AM",
+          "Hotel breakfast; weekend service ends 10 AM."
+        ],
+        [
+          "9:30–11:30 AM",
+          "Relaxed morning; prepare warm layers and check park/ride status."
+        ],
+        [
+          "11:30 AM–12:15 PM",
+          "Substantial lunch near hotel before park."
+        ],
+        [
+          "12:45–2 PM",
+          "Order Uber/Lyft to Six Flags; allow pickup, drive, security and entry."
+        ],
+        [
+          "2–5 PM",
+          "Priority rides early, subject to cold-weather operation; snack and seated break as needed."
+        ],
+        [
+          "5–6 PM",
+          "Dinner inside park; move the meal around confirmed show/tree-lighting times."
+        ],
+        [
+          "6–8 PM",
+          "Lights, shows and available rides; actual park closing time controls departure."
+        ],
+        [
+          "After visit",
+          "Uber/Lyft back; allow 45–75 minutes door to door, possibly longer during closing-time demand."
+        ]
+      ],
+      "note": "2–8 PM is the existing plan, not a verified December 27 operating schedule. Updated Dec19: all travel times/distances are planning estimates, not live route measurements. Use linked Maps for current routing; verify holiday hours and ticket slots. Meals/snacks share the existing daily food allowance. Optional shopping is not added to the budget.",
+      "originalStops": [
         [
           "Morning",
           "Hotel breakfast"
@@ -127,13 +352,85 @@
           "Return to hotel"
         ]
       ],
-      "note": "2–8 PM is the existing plan, not a verified December 27 operating schedule."
+      "travel": [
+        [
+          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
+          "Six Flags Over Georgia, 275 Riverside Pkwy, Austell, GA",
+          "driving",
+          "Hotel to Six Flags · approximately 15–20 miles",
+          "25–45 min driving + 10–20 min pickup; security/entry additional.",
+          "Enter Six Flags Over Georgia in Uber/Lyft; follow driver/app and park pickup/dropoff guidance. $90 original family round-trip allowance, not a quote."
+        ],
+        [
+          "Six Flags Over Georgia, 275 Riverside Pkwy, Austell, GA",
+          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
+          "driving",
+          "Six Flags to hotel · approximately 15–20 miles",
+          "45–75 min including pickup; closing-time waits can exceed this.",
+          "Check fare and pickup zone before leaving the park. No transit alternative is treated as verified."
+        ]
+      ],
+      "nearby": [
+        [
+          "Cold-weather contingency",
+          "Six Flags Over Georgia, Austell, GA",
+          "Check ride status before ordering Uber; use indoor dining and shows for warming breaks. Leave early if conditions or energy make rides unsuitable.",
+          "No optional event added"
+        ]
+      ]
     },
     {
       "date": "Mon · Dec 28",
       "title": "Zoo, Ponce, BeltLine & Skyline Park",
       "food": 135,
       "stops": [
+        [
+          "8–8:45 AM",
+          "Hotel breakfast; weekday service ends 9:30 AM."
+        ],
+        [
+          "9–10 AM",
+          "Rideshare to Zoo; allow pickup and entrance queue."
+        ],
+        [
+          "10 AM–12:45 PM",
+          "Zoo Atlanta; snack around 11:30 and bathroom before leaving."
+        ],
+        [
+          "12:45–1:45 PM",
+          "Exit Zoo, request rideshare and transfer to Ponce City Market."
+        ],
+        [
+          "1:45–2:45 PM",
+          "Lunch at Ponce food hall: Botiwalla is one named option; browse the retained restaurant directory for alternatives."
+        ],
+        [
+          "2:45–3:15 PM",
+          "Indoor browsing and rest."
+        ],
+        [
+          "3:15–4:15 PM",
+          "Short out-and-back BeltLine walk, returning to Ponce; shorten in cold/rain."
+        ],
+        [
+          "4:15–5 PM",
+          "Warm drink, snack and indoor break; optional Whole Foods essentials stop instead of browsing."
+        ],
+        [
+          "5–6 PM",
+          "Dinner at Ponce; keep a separate meal from afternoon dessert."
+        ],
+        [
+          "6–7:30 PM",
+          "Skyline Park if operating and weather permits; food hall browsing is the indoor fallback."
+        ],
+        [
+          "7:30–8:15 PM",
+          "Rideshare back to hotel."
+        ]
+      ],
+      "note": "Skyline Park publishes regular Monday hours 3–10 PM; holiday exceptions and weather remain to verify. Updated Dec19: all travel times/distances are planning estimates, not live route measurements. Use linked Maps for current routing; verify holiday hours and ticket slots. Meals/snacks share the existing daily food allowance. Optional shopping is not added to the budget.",
+      "originalStops": [
         [
           "Morning",
           "Hotel breakfast"
@@ -163,13 +460,125 @@
           "Return to hotel"
         ]
       ],
-      "note": "Skyline Park publishes regular Monday hours 3–10 PM; holiday exceptions and weather remain to verify."
+      "travel": [
+        [
+          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
+          "Zoo Atlanta, 800 Cherokee Ave SE, Atlanta, GA",
+          "driving",
+          "Hotel to Zoo · approximately 4–6 miles",
+          "15–25 min drive + 10–15 min pickup.",
+          "Use Zoo Atlanta visitor entrance; allow walking and admission queue."
+        ],
+        [
+          "Zoo Atlanta, 800 Cherokee Ave SE, Atlanta, GA",
+          "Ponce City Market, 675 Ponce de Leon Ave NE, Atlanta, GA",
+          "driving",
+          "Zoo to Ponce · approximately 5–7 miles",
+          "20–35 min drive + 10–20 min exit/pickup.",
+          "Set destination to Ponce City Market; confirm a legal dropoff point with driver."
+        ],
+        [
+          "Ponce City Market, 675 Ponce de Leon Ave NE, Atlanta, GA",
+          "Atlanta BeltLine Eastside Trail at Ponce City Market",
+          "walking",
+          "Ponce to BeltLine access · approximately 0.1–0.3 mile",
+          "3–8 min to access; plan a 30–60 min out-and-back, not an obligatory long walk.",
+          "Use marked BeltLine access at Ponce and return to the same complex for dinner."
+        ],
+        [
+          "Ponce City Market, 675 Ponce de Leon Ave NE, Atlanta, GA",
+          "Skyline Park at Ponce City Market, Atlanta, GA",
+          "walking",
+          "Food hall to Skyline rooftop entry · same complex",
+          "5–10 min internal walk + ticket/elevator queues.",
+          "Follow Roof/Skyline signs; admission and holiday/weather operation need confirmation."
+        ],
+        [
+          "Ponce City Market, 675 Ponce de Leon Ave NE, Atlanta, GA",
+          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
+          "driving",
+          "Ponce to hotel · approximately 2–4 miles",
+          "15–25 min drive + 10–15 min pickup.",
+          "Original Monday rideshare allowance $55 covers the day; actual fares may vary."
+        ]
+      ],
+      "nearby": [
+        [
+          "Groceries / snacks",
+          "Whole Foods Market, 650 Ponce de Leon Ave NE, Atlanta, GA",
+          "From Ponce: approximately 0.2–0.4 mile / 5–10 min walk using pedestrian crossings. Regular listed hours 8 AM–10 PM; holiday exceptions need confirmation.",
+          "As purchased; prepared food may cost more than a quick-service meal"
+        ],
+        [
+          "Lunch option",
+          "Botiwalla, Ponce City Market, Atlanta, GA",
+          "Inside food hall; allow 3–8 min internal walk and ordering queue. Indian street-food option; retain other directory choices.",
+          "Use existing daily food allowance; see restaurant card estimate"
+        ],
+        [
+          "Indoor shopping backup",
+          "Ponce City Market, Atlanta, GA",
+          "Stay in food hall and shops if BeltLine/rooftop is too cold; no extra rideshare required. Individual tenant hours differ.",
+          "Browsing free; purchases extra"
+        ]
+      ]
     },
     {
       "date": "Tue · Dec 29",
       "title": "Fernbank & Return",
       "food": 110,
       "stops": [
+        [
+          "8–8:45 AM",
+          "Hotel breakfast; weekday buffet ends 9:30 AM."
+        ],
+        [
+          "8:45–9:15 AM",
+          "Checkout and confirm luggage storage with front desk."
+        ],
+        [
+          "9:15–10 AM",
+          "Rideshare to Fernbank; allow pickup and entry."
+        ],
+        [
+          "10 AM–12:30 PM",
+          "Fernbank Museum; snack/rest as needed."
+        ],
+        [
+          "12:30–1:30 PM",
+          "Lunch at museum cafe if open; ask about service before the visit."
+        ],
+        [
+          "1:30–2:15 PM",
+          "Rideshare to hotel."
+        ],
+        [
+          "2:15–4 PM",
+          "Flexible nearby break and snacks; keep luggage pickup and airport departure protected."
+        ],
+        [
+          "Around 4 PM",
+          "Early dinner or buy a meal for the airport; adjust if still full from lunch."
+        ],
+        [
+          "4–4:30 PM",
+          "Collect luggage, bathrooms, check flight and transport status."
+        ],
+        [
+          "Around 4:30 PM",
+          "Leave for ATL; target terminal arrival about 5:30–6 PM, earlier if airline/baggage instructions require."
+        ],
+        [
+          "8:43 PM",
+          "Frontier ATL to FLL scheduled departure."
+        ],
+        [
+          "10:45 PM",
+          "Arrive FLL; allow baggage/exit time before rideshare to Doral."
+        ]
+      ],
+      "note": "Fernbank's published December 26–30 extended hours cover this visit. Updated Dec19: all travel times/distances are planning estimates, not live route measurements. Use linked Maps for current routing; verify holiday hours and ticket slots. Meals/snacks share the existing daily food allowance. Optional shopping is not added to the budget.",
+      "originalStops": [
         [
           "Morning",
           "Breakfast, checkout and luggage storage"
@@ -203,7 +612,54 @@
           "Return to Doral"
         ]
       ],
-      "note": "Fernbank's published December 26–30 extended hours cover this visit."
+      "travel": [
+        [
+          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
+          "Fernbank Museum, 767 Clifton Rd NE, Atlanta, GA",
+          "driving",
+          "Hotel to Fernbank · approximately 5–7 miles",
+          "20–35 min drive + 10–15 min pickup.",
+          "Use Fernbank Museum of Natural History, not Fernbank Science Center."
+        ],
+        [
+          "Fernbank Museum, 767 Clifton Rd NE, Atlanta, GA",
+          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
+          "driving",
+          "Fernbank back to luggage · approximately 5–7 miles",
+          "20–35 min drive + 10–15 min pickup.",
+          "Keep luggage collection at hotel before airport trip; original Fernbank round-trip allowance $60."
+        ],
+        [
+          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
+          "ATL Airport Domestic Terminal, Atlanta, GA",
+          "transit",
+          "Hotel to ATL · MARTA primary",
+          "60–90 min total: station walk 15–20, train about 25–35, plus waits and terminal walking.",
+          "Walk to Civic Center MARTA; board a SOUTHBOUND train displaying Airport. Stay aboard to Airport station at Domestic Terminal; follow airline signs. Check service alerts and flight terminal before leaving. Original four-person rail allowance $10; confirm current fare/media requirements."
+        ],
+        [
+          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
+          "ATL Airport Domestic Terminal, Atlanta, GA",
+          "driving",
+          "Hotel to ATL · rideshare backup",
+          "25–50 min drive + 10–20 min pickup; more in heavy traffic.",
+          "Set the correct Frontier departure terminal in the app. Check live traffic; backup Uber cost is not included in the $10 rail allowance."
+        ]
+      ],
+      "nearby": [
+        [
+          "Indoor flexibility",
+          "Fernbank Museum, Atlanta, GA",
+          "Stay within the museum during the scheduled visit; cafe/gift shop are convenient breaks. Check cafe closing time on arrival.",
+          "Meals / purchases use existing allowance"
+        ],
+        [
+          "Departure-day backup",
+          "SpringHill Suites Atlanta Downtown",
+          "Hotel lobby break and nearby food; avoid new cross-city shopping trips before flight.",
+          "As purchased"
+        ]
+      ]
     }
   ],
   "attractions": [
@@ -4782,5 +5238,6 @@
     }
   ],
   "retainedCandidates": [],
-  "mealPolicy": "One fast-food meal and one other option per day, plus snacks, drinks and desserts. Retain all directory candidates; wings and pizza are not preferred meal choices."
+  "mealPolicy": "One fast-food meal and one other option per day, plus snacks, drinks and desserts. Retain all directory candidates; wings and pizza are not preferred meal choices.",
+  "planningUpdate": "December 19, 2026: balanced timing, explicit meals/rest, transport and nearby options. No rental car or outlet trip. Historical budget unchanged."
 }
