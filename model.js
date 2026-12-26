@@ -35,7 +35,7 @@ export function calculate(data,state) {
   const sum=rows=>dollars(rows.reduce((s,r)=>s+cents(r.amount),0));
   const baseline=sum(rows);
   const transport=data.transOptions.find(t=>t[0]===state.transport)[1];
-  const adjustment=dollars(cents(transport)-cents(365.90));
+  const adjustment=dollars(cents(transport)-cents(data.balancedTransportBaseline??365.90));
   const optional=dollars(state.extras.reduce((s,i)=>s+cents(data.options[i][1]),0));
   const contingency=state.reserve?200:0;
   const total=dollars(cents(baseline)+cents(adjustment)+cents(optional)+cents(contingency));
@@ -62,7 +62,7 @@ export function report(data,state) {
     'Contingency: '+money(c.contingency),'', 'SAVED RESTAURANTS',
     ...data.restaurants.filter(r=>state.picks.includes(r.id)).map(r=>r.name+' · '+r.area+' · $'+r.price+' · '+r.description),
     '', 'OPEN PREPARATION ITEMS',...data.todo.filter((_,i)=>!state.checks.includes(i)).map(t=>'- '+t),
-    '', 'Plan audit: December 13, 2026. Estimates and unverified branches/hours stay unverified until checked.',
+    '', 'Plan audit: '+data.auditDate+'. Estimates and unverified branches/hours stay unverified until checked.',
     'Please answer using this trip plan and the update above; verify current details when necessary.'
   ].join('\n');
 }

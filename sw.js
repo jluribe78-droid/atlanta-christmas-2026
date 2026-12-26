@@ -1,4 +1,4 @@
-const VERSION='2b493a39a3c4';
+const VERSION='af10b71cc031';
 const SHELL='atlanta-shell-'+VERSION;
 const FULL='atlanta-full-'+VERSION;
 const SHELL_FILES=['./','./index.html','./app.js','./model.js','./styles.css','./accessibility.css','./data/trip.json','./data/photos.json','./manifest.webmanifest','./assets/icon-192.png','./assets/icon-512.png','./asset-manifest.json'];

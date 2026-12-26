@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13",
+  "version": "2026-12-26",
   "recoveredOn": "2026-12-15",
   "sourceNode": "c069599d-cdeb-45d8-8969-fac8b7d9caf6",
   "sections": [
@@ -281,43 +281,47 @@
     },
     {
       "date": "Sun · Dec 27",
-      "title": "Six Flags Holiday in the Park",
+      "title": "Fernbank, Ponce food hall & shopping",
       "food": 140,
       "stops": [
         [
           "8:30–9:30 AM",
-          "Hotel breakfast; weekend service ends 10 AM."
+          "Hotel breakfast; included, weekend service 7–10 AM."
         ],
         [
-          "9:30–11:30 AM",
-          "Relaxed morning; prepare warm layers and check park/ride status."
+          "9:45–10:30 AM",
+          "Uber/Lyft to Fernbank; allow pickup, drive and admission."
         ],
         [
-          "11:30 AM–12:15 PM",
-          "Substantial lunch near hotel before park."
+          "10:30 AM–12:30 PM",
+          "Fernbank dinosaur halls and indoor exhibits; select your included giant-screen film on arrival."
         ],
         [
-          "12:45–2 PM",
-          "Order Uber/Lyft to Six Flags; allow pickup, drive, security and entry."
+          "12:30–1:15 PM",
+          "Lunch at Bean Sprouts inside Fernbank; cafe normally open 10 AM–4 PM."
         ],
         [
-          "2–5 PM",
-          "Priority rides early, subject to cold-weather operation; snack and seated break as needed."
+          "1:15–2:30 PM",
+          "Included film and remaining exhibits; take a seated break. Adjust this window to the actual film time."
+        ],
+        [
+          "2:30–3 PM",
+          "Uber/Lyft to Ponce City Market; allow pickup and traffic."
+        ],
+        [
+          "3–5 PM",
+          "Indoor shopping, coffee, dessert and rest at Ponce. Skip outdoor walks in rain."
         ],
         [
           "5–6 PM",
-          "Dinner inside park; move the meal around confirmed show/tree-lighting times."
+          "Dinner at Ponce food hall; Botiwalla, El Super Pan or H&F Burger. Choose one meal, no wings or pizza."
         ],
         [
-          "6–8 PM",
-          "Lights, shows and available rides; actual park closing time controls departure."
-        ],
-        [
-          "After visit",
-          "Uber/Lyft back; allow 45–75 minutes door to door, possibly longer during closing-time demand."
+          "6–6:45 PM",
+          "Uber/Lyft to hotel; relaxed evening."
         ]
       ],
-      "note": "2–8 PM is the existing plan, not a verified December 27 operating schedule. Updated Dec19: all travel times/distances are planning estimates, not live route measurements. Use linked Maps for current routing; verify holiday hours and ticket slots. Meals/snacks share the existing daily food allowance. Optional shopping is not added to the budget.",
+      "note": "Updated December 26: Six Flags canceled by family. Rain and cold forecast for Sunday; prioritize indoor spaces. Fernbank confirms Dec27 10 AM–8 PM; CityPASS includes daytime entry and one film, selected on arrival. Ponce food hall Sunday 11 AM–10 PM; individual shops vary. Driving and pickup times are estimates. Shopping is extra. Six Flags payment/refund remains unverified in the ledger.",
       "originalStops": [
         [
           "Morning",
@@ -355,81 +359,97 @@
       "travel": [
         [
           "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
-          "Six Flags Over Georgia, 275 Riverside Pkwy, Austell, GA",
+          "Fernbank Museum, 767 Clifton Rd NE, Atlanta, GA",
           "driving",
-          "Hotel to Six Flags · approximately 15–20 miles",
-          "25–45 min driving + 10–20 min pickup; security/entry additional.",
-          "Enter Six Flags Over Georgia in Uber/Lyft; follow driver/app and park pickup/dropoff guidance. $90 original family round-trip allowance, not a quote."
+          "Hotel → Fernbank · recommended rideshare",
+          "20–30 min drive + 5–15 min pickup; allow 45 min total.",
+          "Direct rideshare avoids bus transfers and exposed waits in rain. Set destination to Fernbank Museum, not Fernbank Science Center."
         ],
         [
-          "Six Flags Over Georgia, 275 Riverside Pkwy, Austell, GA",
+          "Fernbank Museum, 767 Clifton Rd NE, Atlanta, GA",
+          "Ponce City Market, 675 Ponce de Leon Ave NE, Atlanta, GA",
+          "driving",
+          "Fernbank → Ponce · recommended rideshare",
+          "15–20 min drive + 5–10 min pickup.",
+          "Request pickup near the museum entrance; confirm a legal dropoff at Ponce."
+        ],
+        [
+          "Ponce City Market, 675 Ponce de Leon Ave NE, Atlanta, GA",
           "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
           "driving",
-          "Six Flags to hotel · approximately 15–20 miles",
-          "45–75 min including pickup; closing-time waits can exceed this.",
-          "Check fare and pickup zone before leaving the park. No transit alternative is treated as verified."
+          "Ponce → hotel · recommended rideshare",
+          "15–25 min drive + 5–15 min pickup.",
+          "Check Uber/Lyft before leaving the indoor food hall. Sunday allowance $70 for three rides is an estimate, not a quote."
         ]
       ],
       "nearby": [
         [
-          "Cold-weather contingency",
-          "Six Flags Over Georgia, Austell, GA",
-          "Check ride status before ordering Uber; use indoor dining and shows for warming breaks. Leave early if conditions or energy make rides unsuitable.",
-          "No optional event added"
+          "Lunch inside museum",
+          "Bean Sprouts Fernbank Museum, Atlanta, GA",
+          "First floor; no outdoor transfer. Normally 10 AM–4 PM.",
+          "Within $140 Sunday food allowance"
+        ],
+        [
+          "Food hall + shopping",
+          "Ponce City Market, 675 Ponce de Leon Ave NE, Atlanta, GA",
+          "Stay indoors; Botiwalla, El Super Pan and H&F Burger are researched options. Check individual hours.",
+          "Meals within daily allowance; shopping extra"
+        ],
+        [
+          "Grocery essentials",
+          "Whole Foods Market, 650 Ponce de Leon Ave NE, Atlanta, GA",
+          "Optional 5–10 min walk from Ponce using crossings; skip in heavy rain. Check hours.",
+          "As purchased"
         ]
       ]
     },
     {
       "date": "Mon · Dec 28",
-      "title": "Zoo, Ponce, BeltLine & Skyline Park",
+      "title": "Zoo, rest & optional BeltLine / Skyline",
       "food": 135,
       "stops": [
         [
           "8–8:45 AM",
-          "Hotel breakfast; weekday service ends 9:30 AM."
+          "Hotel breakfast; included, weekday service ends 9:30 AM."
         ],
         [
           "9–10 AM",
-          "Rideshare to Zoo; allow pickup and entrance queue."
+          "Uber/Lyft to Zoo Atlanta; allow pickup and entry."
         ],
         [
           "10 AM–12:45 PM",
-          "Zoo Atlanta; snack around 11:30 and bathroom before leaving."
+          "Zoo Atlanta; snack and seated break around 11:30. Check animal availability and weather."
         ],
         [
           "12:45–1:45 PM",
-          "Exit Zoo, request rideshare and transfer to Ponce City Market."
+          "Lunch near Zoo / Grant Park; choose a researched nearby restaurant and check opening before walking."
         ],
         [
-          "1:45–2:45 PM",
-          "Lunch at Ponce food hall: Botiwalla is one named option; browse the retained restaurant directory for alternatives."
+          "1:45–3 PM",
+          "Rideshare to hotel; rest and warm up."
         ],
         [
-          "2:45–3:15 PM",
-          "Indoor browsing and rest."
+          "3–4 PM",
+          "Optional rideshare to Ponce for a short BeltLine walk; only if weather and energy permit. Indoor shopping and dining already moved to Sunday."
         ],
         [
-          "3:15–4:15 PM",
-          "Short out-and-back BeltLine walk, returning to Ponce; shorten in cold/rain."
-        ],
-        [
-          "4:15–5 PM",
-          "Warm drink, snack and indoor break; optional Whole Foods essentials stop instead of browsing."
+          "4–5 PM",
+          "Warm drink, snack and rest at Ponce; shorten the afternoon if tired."
         ],
         [
           "5–6 PM",
-          "Dinner at Ponce; keep a separate meal from afternoon dessert."
+          "Dinner at Ponce if doing Skyline; otherwise dine near the hotel."
         ],
         [
           "6–7:30 PM",
-          "Skyline Park if operating and weather permits; food hall browsing is the indoor fallback."
+          "Optional Skyline Park, subject to weather, holiday hours and tickets. Skip if tired; no replacement purchase required."
         ],
         [
           "7:30–8:15 PM",
           "Rideshare back to hotel."
         ]
       ],
-      "note": "Skyline Park publishes regular Monday hours 3–10 PM; holiday exceptions and weather remain to verify. Updated Dec19: all travel times/distances are planning estimates, not live route measurements. Use linked Maps for current routing; verify holiday hours and ticket slots. Meals/snacks share the existing daily food allowance. Optional shopping is not added to the budget.",
+      "note": "Ponce shopping and main food-hall visit moved to Sunday. Monday afternoon BeltLine/Skyline is optional and can be skipped for rest. Check rooftop weather operation and ticket status. $55 transport allowance retained; extra rides may cost more. All travel times are estimates.",
       "originalStops": [
         [
           "Morning",
@@ -471,11 +491,19 @@
         ],
         [
           "Zoo Atlanta, 800 Cherokee Ave SE, Atlanta, GA",
+          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
+          "driving",
+          "Zoo → hotel · rest break",
+          "15–25 min drive + 5–15 min pickup.",
+          "Eat lunch before returning; avoid another cross-city food trip."
+        ],
+        [
+          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
           "Ponce City Market, 675 Ponce de Leon Ave NE, Atlanta, GA",
           "driving",
-          "Zoo to Ponce · approximately 5–7 miles",
-          "20–35 min drive + 10–20 min exit/pickup.",
-          "Set destination to Ponce City Market; confirm a legal dropoff point with driver."
+          "Optional hotel → Ponce / Skyline",
+          "15–25 min drive + 5–15 min pickup.",
+          "Only book if taking the optional afternoon; extra rides may exceed the retained $55 allowance."
         ],
         [
           "Ponce City Market, 675 Ponce de Leon Ave NE, Atlanta, GA",
@@ -525,59 +553,47 @@
     },
     {
       "date": "Tue · Dec 29",
-      "title": "Fernbank & Return",
+      "title": "Flexible downtown & return flight",
       "food": 110,
       "stops": [
         [
-          "8–8:45 AM",
-          "Hotel breakfast; weekday buffet ends 9:30 AM."
+          "8–9 AM",
+          "Hotel breakfast; weekday service ends 9:30 AM."
         ],
         [
-          "8:45–9:15 AM",
-          "Checkout and confirm luggage storage with front desk."
+          "9–10 AM",
+          "Pack, check out by hotel deadline and arrange luggage storage with reception."
         ],
         [
-          "9:15–10 AM",
-          "Rideshare to Fernbank; allow pickup and entry."
+          "10 AM–noon",
+          "Flexible downtown time: finish an unvisited CityPASS attraction if eligible, or relax. Fernbank is now Sunday; no repeat ticket included."
         ],
         [
-          "10 AM–12:30 PM",
-          "Fernbank Museum; snack/rest as needed."
+          "Noon–1 PM",
+          "Lunch near hotel or downtown attractions; avoid a long detour."
         ],
         [
-          "12:30–1:30 PM",
-          "Lunch at museum cafe if open; ask about service before the visit."
+          "1–3:30 PM",
+          "Rest, coffee or short shopping stop; stay near the hotel."
         ],
         [
-          "1:30–2:15 PM",
-          "Rideshare to hotel."
+          "3:30–4:15 PM",
+          "Early dinner and restroom break; collect all luggage."
         ],
         [
-          "2:15–4 PM",
-          "Flexible nearby break and snacks; keep luggage pickup and airport departure protected."
+          "4:30 PM",
+          "Depart for ATL Airport. Rideshare is simplest with bags; MARTA alternative below."
         ],
         [
-          "Around 4 PM",
-          "Early dinner or buy a meal for the airport; adjust if still full from lunch."
+          "5:30–6 PM target",
+          "Arrive at airport for 8:43 PM Frontier departure; allow security and gate walking."
         ],
         [
-          "4–4:30 PM",
-          "Collect luggage, bathrooms, check flight and transport status."
-        ],
-        [
-          "Around 4:30 PM",
-          "Leave for ATL; target terminal arrival about 5:30–6 PM, earlier if airline/baggage instructions require."
-        ],
-        [
-          "8:43 PM",
-          "Frontier ATL to FLL scheduled departure."
-        ],
-        [
-          "10:45 PM",
-          "Arrive FLL; allow baggage/exit time before rideshare to Doral."
+          "8:43–10:45 PM",
+          "ATL → FLL flight; arrange return ride to Doral."
         ]
       ],
-      "note": "Fernbank's published December 26–30 extended hours cover this visit. Updated Dec19: all travel times/distances are planning estimates, not live route measurements. Use linked Maps for current routing; verify holiday hours and ticket slots. Meals/snacks share the existing daily food allowance. Optional shopping is not added to the budget.",
+      "note": "Fernbank moved to Sunday. Keep Tuesday flexible and protect the airport departure buffer. Do not assume repeat CityPASS admission. Airport food depends on terminal/concourse. No rental car.",
       "originalStops": [
         [
           "Morning",
@@ -615,49 +631,33 @@
       "travel": [
         [
           "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
-          "Fernbank Museum, 767 Clifton Rd NE, Atlanta, GA",
-          "driving",
-          "Hotel to Fernbank · approximately 5–7 miles",
-          "20–35 min drive + 10–15 min pickup.",
-          "Use Fernbank Museum of Natural History, not Fernbank Science Center."
-        ],
-        [
-          "Fernbank Museum, 767 Clifton Rd NE, Atlanta, GA",
-          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
-          "driving",
-          "Fernbank back to luggage · approximately 5–7 miles",
-          "20–35 min drive + 10–15 min pickup.",
-          "Keep luggage collection at hotel before airport trip; original Fernbank round-trip allowance $60."
-        ],
-        [
-          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
-          "ATL Airport Domestic Terminal, Atlanta, GA",
-          "transit",
-          "Hotel to ATL · MARTA primary",
-          "60–90 min total: station walk 15–20, train about 25–35, plus waits and terminal walking.",
-          "Walk to Civic Center MARTA; board a SOUTHBOUND train displaying Airport. Stay aboard to Airport station at Domestic Terminal; follow airline signs. Check service alerts and flight terminal before leaving. Original four-person rail allowance $10; confirm current fare/media requirements."
-        ],
-        [
-          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
           "ATL Airport Domestic Terminal, Atlanta, GA",
           "driving",
-          "Hotel to ATL · rideshare backup",
-          "25–50 min drive + 10–20 min pickup; more in heavy traffic.",
-          "Set the correct Frontier departure terminal in the app. Check live traffic; backup Uber cost is not included in the $10 rail allowance."
+          "Hotel → ATL · rideshare with luggage",
+          "25–50 min drive + 5–15 min pickup; allow traffic buffer.",
+          "Leave around 4:30 PM and target terminal arrival 5:30–6 PM. Confirm Frontier terminal and gate. MARTA alternative: walk about 15–20 min to Civic Center, take southbound Red/Gold Airport train, allow 60–90 min door to door including waits."
+        ],
+        [
+          "Fort Lauderdale-Hollywood International Airport, FL",
+          "Doral, FL",
+          "driving",
+          "FLL → Doral · rideshare",
+          "Approximately 35–60 min drive plus exit/pickup; check traffic.",
+          "Confirm pickup terminal in app. Tuesday $60 allowance assumes MARTA to ATL plus approximately $50 FLL return; ATL rideshare costs extra."
         ]
       ],
       "nearby": [
         [
-          "Indoor flexibility",
-          "Fernbank Museum, Atlanta, GA",
-          "Stay within the museum during the scheduled visit; cafe/gift shop are convenient breaks. Check cafe closing time on arrival.",
-          "Meals / purchases use existing allowance"
+          "Flexible downtown essentials",
+          "CVS, 235 Peachtree St NE, Atlanta, GA",
+          "Check store hours and branch access; remain within reach of hotel luggage pickup.",
+          "As purchased"
         ],
         [
-          "Departure-day backup",
-          "SpringHill Suites Atlanta Downtown",
-          "Hotel lobby break and nearby food; avoid new cross-city shopping trips before flight.",
-          "As purchased"
+          "Indoor rest",
+          "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
+          "Hotel lobby / room only if access approved after checkout.",
+          "Ask hotel about luggage storage"
         ]
       ]
     }
@@ -714,7 +714,7 @@
     ],
     [
       "Six Flags Over Georgia",
-      "Sun · 2–8 PM planned",
+      "Canceled · not in active itinerary",
       "$118.89 planned",
       "275 Riverside Pkwy, Austell, GA",
       "https://www.sixflags.com/overgeorgia/events/holiday-in-the-park"
@@ -756,7 +756,7 @@
     ],
     [
       "Fernbank Museum",
-      "Tue · 10 AM–1 PM",
+      "Sun · 10:30 AM–2:30 PM",
       "CityPASS",
       "767 Clifton Rd NE, Atlanta, GA",
       "https://fernbankmuseum.org/visit/plan-your-visit"
@@ -1049,7 +1049,7 @@
       461.2
     ],
     [
-      "Six Flags",
+      "Six Flags canceled · verify sunk cost/refund",
       "Attractions",
       118.89
     ],
@@ -1069,9 +1069,9 @@
       20
     ],
     [
-      "Sunday Six Flags rideshare",
+      "Sunday Fernbank / Ponce rideshares",
       "Transportation",
-      90
+      70
     ],
     [
       "Monday rideshares",
@@ -1079,9 +1079,9 @@
       55
     ],
     [
-      "Tuesday Fernbank/airport/Doral",
+      "Tuesday airport / Doral transport",
       "Transportation",
-      120
+      60
     ],
     [
       "Friday food",
@@ -1134,18 +1134,18 @@
   "transOptions": [
     [
       "Economy",
-      180.9,
-      "Transit-heavy; Six Flags service unverified"
+      220.9,
+      "Revised planning allowance; more transit, verify departures"
     ],
     [
       "Balanced",
-      365.9,
-      "Walking, transit and rideshare"
+      285.9,
+      "Revised Sunday rideshares; Tuesday MARTA to ATL"
     ],
     [
       "Rideshare-heavy",
-      420.9,
-      "More direct car journeys"
+      340.9,
+      "Revised planning allowance with more direct rides"
     ]
   ],
   "nights": [
@@ -1178,12 +1178,12 @@
     ],
     [
       "Sunday",
-      "Six Flags Holiday in the Park",
-      "2–8 PM planned",
-      "$118.89 planned",
-      "Austell rideshare",
-      "275 Riverside Pkwy, Austell, GA",
-      "https://www.sixflags.com/overgeorgia/events/holiday-in-the-park"
+      "Ponce food hall & relaxed evening",
+      "3–6 PM",
+      "Meals within daily allowance",
+      "Fernbank → Ponce rideshare",
+      "675 Ponce De Leon Ave NE, Atlanta, GA",
+      "https://poncecitymarket.com/"
     ],
     [
       "Monday",
@@ -1247,7 +1247,7 @@
     "Confirm actual attraction payment statuses",
     "Check CityPASS reservations",
     "Confirm Christmas Day dining",
-    "Verify Six Flags Dec 27 operating hours",
+    "Resolve canceled Six Flags ticket payment / refund",
     "Check Atlantic Station skating",
     "Confirm Skyline Park holiday hours",
     "Check Botanical Garden if adding",
@@ -5167,28 +5167,28 @@
     ],
     [
       "Sunday",
-      90,
-      "Six Flags rideshare round trip"
+      70,
+      "Hotel → Fernbank → Ponce → hotel; three estimated rideshares"
     ],
     [
       "Monday",
       55,
-      "Hotel → Zoo → Ponce → hotel rideshares"
+      "Zoo and optional Ponce / Skyline rides; $55 allowance may need extra if returning to hotel for rest"
     ],
     [
       "Tuesday",
-      120,
-      "Fernbank round trip ~$60; MARTA to ATL ~$10; FLL → Doral ~$50"
+      60,
+      "MARTA to ATL approximately $10 for four + FLL → Doral approximately $50; ATL rideshare extra"
     ]
   ],
-  "transportNote": "MARTA working estimate $2.50/person/ride. Hotel valet estimate $55/night × 4 = $220 before rental, fuel and other parking. Economy Six Flags transit remains unverified.",
+  "transportNote": "December 26 revision: no Six Flags or rental car. All transport figures are allowances, not live quotes. MARTA fare and holiday departures require checking. Six Flags ticket remains a possible sunk cost until purchase/refund status is confirmed.",
   "audit": [
-    "CityPASS: Your five selected attractions are eligible. The pass allows five choices from six attractions, with nine days to use them.",
-    "Fernbank: December 29 falls within its published December 26–30 extended holiday hours of 10 AM–8 PM. Your 10 AM–1 PM visit fits.",
-    "Six Flags: Holiday in the Park is advertised for select dates through January 3, with a nightly 5:30 PM tree lighting and seasonal food. The specific December 27 operating hours still need checking.",
-    "Restaurants: The verified locations include Atlanta Breakfast Club beside the Aquarium, The Varsity on North Avenue, and Botiwalla and H&F Burger inside Ponce City Market. Botiwalla's listed holiday exceptions do not affect the planned Monday visit."
+    "Sunday: Fernbank and Ponce replace Six Flags; Fernbank CityPASS includes daytime entry and one film.",
+    "Monday: Zoo plus optional BeltLine/Skyline, with hotel rest.",
+    "Tuesday: flexible downtown and airport; Fernbank removed.",
+    "Six Flags admission allowance remains in ledger as possible sunk cost; no refund assumed. Saved actual amounts and statuses are retained."
   ],
-  "auditDate": "December 13, 2026",
+  "auditDate": "December 26, 2026",
   "gardenNote": "Garden Lights is confirmed for Nov 14, 2026–Jan 10, 2027. Its previous $79.80 family allowance is retained, but current reporting shows higher peak-night general admission; the allowance is not a verified Dec 25–29 ticket price.",
   "featured": [
     {
@@ -5239,5 +5239,6 @@
   ],
   "retainedCandidates": [],
   "mealPolicy": "One fast-food meal and one other option per day, plus snacks, drinks and desserts. Retain all directory candidates; wings and pizza are not preferred meal choices.",
-  "planningUpdate": "December 19, 2026: balanced timing, explicit meals/rest, transport and nearby options. No rental car or outlet trip. Historical budget unchanged."
+  "planningUpdate": "December 26, 2026: Six Flags canceled; Sunday Fernbank/Ponce, lighter Monday and flexible Tuesday. Saved payments retained; refund not assumed.",
+  "balancedTransportBaseline": 285.9
 }
