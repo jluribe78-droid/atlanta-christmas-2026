@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-26",
+  "version": "2026-12-27-weather-plan",
   "recoveredOn": "2026-12-15",
   "sourceNode": "c069599d-cdeb-45d8-8969-fac8b7d9caf6",
   "sections": [
@@ -281,7 +281,7 @@
     },
     {
       "date": "Sun · Dec 27",
-      "title": "Fernbank, Ponce food hall & shopping",
+      "title": "Fernbank & Ponce · rain-flexible Sunday",
       "food": 140,
       "stops": [
         [
@@ -309,19 +309,27 @@
           "Uber/Lyft to Ponce City Market; allow pickup and traffic."
         ],
         [
-          "3–5 PM",
-          "Indoor shopping, coffee, dessert and rest at Ponce. Skip outdoor walks in rain."
+          "3–4:30 PM",
+          "Ponce indoor shopping, coffee, dessert and seated rest; use the food hall and shops if raining."
         ],
         [
-          "5–6 PM",
-          "Dinner at Ponce food hall; Botiwalla, El Super Pan or H&F Burger. Choose one meal, no wings or pizza."
+          "4:30–5:15 PM",
+          "Weather decision: if dry, optional short BeltLine out-and-back from Ponce; if steady rain, stay indoors and move BeltLine plus Skyline to Monday."
         ],
         [
-          "6–6:45 PM",
-          "Uber/Lyft to hotel; relaxed evening."
+          "5:15–6:15 PM",
+          "Dinner at Ponce: Botiwalla, El Super Pan or H&F Burger; choose one meal and check the individual stall hours."
+        ],
+        [
+          "6:15–7:30 PM",
+          "Optional Skyline Park only if dry, operating and everyone has energy; $60 admission for four tonight, games and rides extra. If wet, defer to Monday rather than buying tickets."
+        ],
+        [
+          "After dinner / rooftop",
+          "Uber/Lyft to hotel; no Garden Lights and no scheduled SkyView."
         ]
       ],
-      "note": "Updated December 26: Six Flags canceled by family. Rain and cold forecast for Sunday; prioritize indoor spaces. Fernbank confirms Dec27 10 AM–8 PM; CityPASS includes daytime entry and one film, selected on arrival. Ponce food hall Sunday 11 AM–10 PM; individual shops vary. Driving and pickup times are estimates. Shopping is extra. Six Flags payment/refund remains unverified in the ledger.",
+      "note": "Sunday Dec27: Fernbank and indoor Ponce remain the main plan. Heavy rain: skip BeltLine and outdoor Skyline, then return to hotel; try both Monday instead, not twice. Light rain: decide locally after checking conditions. Fernbank CityPASS includes one film; select its time on arrival. All travel/fare ranges are estimates, not live quotes. Food $140; shopping and rooftop activities extra. Historical ledger amounts and saved payment statuses remain intact.",
       "originalStops": [
         [
           "Morning",
@@ -363,7 +371,7 @@
           "driving",
           "Hotel → Fernbank · recommended rideshare",
           "20–30 min drive + 5–15 min pickup; allow 45 min total.",
-          "Direct rideshare avoids bus transfers and exposed waits in rain. Set destination to Fernbank Museum, not Fernbank Science Center."
+          "Direct rideshare avoids bus transfers and exposed waits in rain. Set destination to Fernbank Museum, not Fernbank Science Center. Planning fare: $20–35 per car for four, not a live quote; allow 5–15 minutes pickup. Compare both apps before booking."
         ],
         [
           "Fernbank Museum, 767 Clifton Rd NE, Atlanta, GA",
@@ -371,7 +379,7 @@
           "driving",
           "Fernbank → Ponce · recommended rideshare",
           "15–20 min drive + 5–10 min pickup.",
-          "Request pickup near the museum entrance; confirm a legal dropoff at Ponce."
+          "Request pickup near the museum entrance; confirm a legal dropoff at Ponce. Planning fare: $12–22 per car for four, not a live quote; allow 5–15 minutes pickup. Compare both apps before booking."
         ],
         [
           "Ponce City Market, 675 Ponce de Leon Ave NE, Atlanta, GA",
@@ -379,7 +387,7 @@
           "driving",
           "Ponce → hotel · recommended rideshare",
           "15–25 min drive + 5–15 min pickup.",
-          "Check Uber/Lyft before leaving the indoor food hall. Sunday allowance $70 for three rides is an estimate, not a quote."
+          "Check Uber/Lyft before leaving the indoor food hall. Sunday allowance $70 for three rides is an estimate, not a quote. Planning fare: $15–25 per car for four, not a live quote; allow 5–15 minutes pickup. Compare both apps before booking."
         ]
       ],
       "nearby": [
@@ -400,56 +408,82 @@
           "Whole Foods Market, 650 Ponce de Leon Ave NE, Atlanta, GA",
           "Optional 5–10 min walk from Ponce using crossings; skip in heavy rain. Check hours.",
           "As purchased"
+        ],
+        [
+          "BeltLine weather-dependent walk",
+          "Atlanta BeltLine Eastside Trail at Ponce City Market",
+          "Free. Direct access from Ponce; choose a 30–45-minute out-and-back in daylight only if comfortable and weather allows. Move to Monday if wet.",
+          "No admission; no extra rideshare from Ponce"
+        ],
+        [
+          "Skyline rooftop decision",
+          "Skyline Park at Ponce City Market, Atlanta, GA",
+          "Outdoor attraction in the same complex. Sunday 11 AM–9 PM, Monday 3–10 PM; last admission 30 minutes before closing. All ages with adult supervision. Confirm weather and holiday operations first.",
+          "Sunday $60 / Monday $40 for four; mini golf +$48; other activities extra"
+        ]
+      ],
+      "weather": [
+        [
+          "🌧 Heavy / persistent rain",
+          "Stay inside Fernbank and Ponce. Skip BeltLine, Skyline and Piedmont. Move the Ponce outdoor activities to Monday. Do not buy nonrefundable rooftop tickets until conditions and operations are checked."
+        ],
+        [
+          "🌤 Dry break",
+          "Try a 30–45-minute BeltLine stroll with a short return to Ponce. Skyline is optional this evening; if completed, skip the repeat Monday."
+        ],
+        [
+          "💰 Rooftop choice",
+          "Sunday admission: $15 each / $60 for four. Monday: $10 each / $40 for four. Mini golf adds $12 each / $48 for four; games and rides separate. All four are age 13+. Fees or special events may change prices."
         ]
       ]
     },
     {
       "date": "Mon · Dec 28",
-      "title": "Zoo, rest & optional BeltLine / Skyline",
+      "title": "Zoo, rest & BeltLine / Skyline weather backup",
       "food": 135,
       "stops": [
         [
           "8–8:45 AM",
-          "Hotel breakfast; included, weekday service ends 9:30 AM."
+          "Hotel breakfast; included, weekday buffet ends 9:30 AM."
         ],
         [
           "9–10 AM",
-          "Uber/Lyft to Zoo Atlanta; allow pickup and entry."
+          "Uber/Lyft to Zoo Atlanta; allow pickup, drive and entry. Check weather and Zoo notices first."
         ],
         [
-          "10 AM–12:45 PM",
-          "Zoo Atlanta; snack and seated break around 11:30. Check animal availability and weather."
+          "10 AM–1 PM",
+          "Zoo Atlanta if conditions are comfortable; snack and seated break around 11:30. Light showers are manageable, but animals may choose indoor shelter."
         ],
         [
-          "12:45–1:45 PM",
-          "Lunch near Zoo / Grant Park; choose a researched nearby restaurant and check opening before walking."
+          "1–1:45 PM",
+          "Lunch near Zoo / Grant Park; choose a nearby researched option, no wings or pizza, and verify opening before walking."
         ],
         [
           "1:45–3 PM",
-          "Rideshare to hotel; rest and warm up."
+          "Uber/Lyft to hotel; rest, dry off and warm up."
         ],
         [
-          "3–4 PM",
-          "Optional rideshare to Ponce for a short BeltLine walk; only if weather and energy permit. Indoor shopping and dining already moved to Sunday."
+          "3–3:30 PM",
+          "If Sunday outdoor activities were deferred and weather is suitable, Uber/Lyft to Ponce City Market; otherwise keep this afternoon flexible near the hotel."
         ],
         [
-          "4–5 PM",
-          "Warm drink, snack and rest at Ponce; shorten the afternoon if tired."
+          "3:30–4:30 PM",
+          "BeltLine daylight stroll from Ponce, free; choose an easy out-and-back and return to the same complex. Skip in heavy rain."
         ],
         [
-          "5–6 PM",
-          "Dinner at Ponce if doing Skyline; otherwise dine near the hotel."
+          "4:30–6 PM",
+          "Skyline Park if dry and operating; $40 admission for four Monday. Mini golf +$48 for four, games/rides extra. Skip a repeat if already visited Sunday."
         ],
         [
-          "6–7:30 PM",
-          "Optional Skyline Park, subject to weather, holiday hours and tickets. Skip if tired; no replacement purchase required."
+          "6–7 PM",
+          "Dinner and dessert at Ponce; Botiwalla, El Super Pan or H&F Burger, with a seated warm-up. If staying downtown, choose dining near the hotel instead."
         ],
         [
-          "7:30–8:15 PM",
-          "Rideshare back to hotel."
+          "7–8 PM",
+          "Uber/Lyft back to hotel; no Garden Lights and SkyView not scheduled."
         ]
       ],
-      "note": "Ponce shopping and main food-hall visit moved to Sunday. Monday afternoon BeltLine/Skyline is optional and can be skipped for rest. Check rooftop weather operation and ticket status. $55 transport allowance retained; extra rides may cost more. All travel times are estimates.",
+      "note": "Monday Dec28: outdoor catch-up only if not completed Sunday and weather permits. BeltLine free; Skyline $40 for four plus separate activities, mini golf +$48. Skyline regular Monday 3–10 PM; last admission 9:30 PM, verify holiday/weather exceptions. Four rides with hotel rest: estimated $55–95 total plus tips/surge, so the retained $55 transport allowance may be low. Food remains $135. No Garden; SkyView not scheduled. Check live fares and hours.",
       "originalStops": [
         [
           "Morning",
@@ -487,7 +521,7 @@
           "driving",
           "Hotel to Zoo · approximately 4–6 miles",
           "15–25 min drive + 10–15 min pickup.",
-          "Use Zoo Atlanta visitor entrance; allow walking and admission queue."
+          "Planning fare $15–25 per car for four, not a live quote. Allow 5–15 minutes pickup. Use the app-designated pickup and check the fare before confirming."
         ],
         [
           "Zoo Atlanta, 800 Cherokee Ave SE, Atlanta, GA",
@@ -495,7 +529,7 @@
           "driving",
           "Zoo → hotel · rest break",
           "15–25 min drive + 5–15 min pickup.",
-          "Eat lunch before returning; avoid another cross-city food trip."
+          "Planning fare $10–20 per car for four, not a live quote. Allow 5–15 minutes pickup. Use the app-designated pickup and check the fare before confirming."
         ],
         [
           "239 Ivan Allen Jr Blvd NW, Atlanta, GA",
@@ -503,7 +537,7 @@
           "driving",
           "Optional hotel → Ponce / Skyline",
           "15–25 min drive + 5–15 min pickup.",
-          "Only book if taking the optional afternoon; extra rides may exceed the retained $55 allowance."
+          "Planning fare $15–25 per car for four, not a live quote. Allow 5–15 minutes pickup. Optional: book only if visiting Ponce; skip if already completed Sunday or too wet."
         ],
         [
           "Ponce City Market, 675 Ponce de Leon Ave NE, Atlanta, GA",
@@ -519,7 +553,7 @@
           "walking",
           "Food hall to Skyline rooftop entry · same complex",
           "5–10 min internal walk + ticket/elevator queues.",
-          "Follow Roof/Skyline signs; admission and holiday/weather operation need confirmation."
+          "Find THE ROOF ticket booth in the Ponce courtyard. Monday admission $10 each, $40 for four; mini golf $12 each extra. No additional vehicle transfer. Check outdoor conditions and operations before paying."
         ],
         [
           "Ponce City Market, 675 Ponce de Leon Ave NE, Atlanta, GA",
@@ -527,7 +561,7 @@
           "driving",
           "Ponce to hotel · approximately 2–4 miles",
           "15–25 min drive + 10–15 min pickup.",
-          "Original Monday rideshare allowance $55 covers the day; actual fares may vary."
+          "Planning fare $15–25 per car for four, not a live quote. Allow 5–15 minutes pickup. Use the app-designated pickup and check the fare before confirming. Full four-ride plan estimated $55–95; historical $55 allowance may need more."
         ]
       ],
       "nearby": [
@@ -538,10 +572,10 @@
           "As purchased; prepared food may cost more than a quick-service meal"
         ],
         [
-          "Lunch option",
-          "Botiwalla, Ponce City Market, Atlanta, GA",
-          "Inside food hall; allow 3–8 min internal walk and ordering queue. Indian street-food option; retain other directory choices.",
-          "Use existing daily food allowance; see restaurant card estimate"
+          "Lunch before the hotel break",
+          "Zoo Atlanta, 800 Cherokee Ave SE, Atlanta, GA",
+          "Eat near Zoo / Grant Park before the hotel transfer; use the contextual lunch cards and verify hours. Ponce dinner is a separate evening choice.",
+          "Within $135 daily food allowance"
         ],
         [
           "Indoor shopping backup",
@@ -549,11 +583,29 @@
           "Stay in food hall and shops if BeltLine/rooftop is too cold; no extra rideshare required. Individual tenant hours differ.",
           "Browsing free; purchases extra"
         ]
+      ],
+      "weather": [
+        [
+          "🌦 Light showers at the Zoo",
+          "Zoo normally remains open in rain. Wear waterproof layers and shoes, take indoor breaks, and expect variable animal visibility. Check opening and any severe-weather notices before leaving."
+        ],
+        [
+          "🌧 Heavy rain / cold",
+          "Do not force Zoo, BeltLine or Skyline. If a later dry window allows a worthwhile Zoo visit, check the last-entry time first; otherwise choose indoor rest, dining or optional Lenox shopping. Zoo animal availability is not guaranteed, including after heavy rain."
+        ],
+        [
+          "🌤 Outdoor catch-up",
+          "If Sunday was wet and Monday is dry: Zoo → lunch → hotel rest → Ponce/BeltLine → Skyline → dinner. If Skyline was completed Sunday, skip the repeat and its extra rides."
+        ],
+        [
+          "🏞 Piedmont / shopping alternatives",
+          "Piedmont is a free outdoor park, not an indoor rain backup. Leave it out of this full Zoo/Ponce day. Lenox is an optional indoor alternative, not an additional stop: Gold Line toward Doraville to Lenox, then mall walkway; check live MARTA service."
+        ]
       ]
     },
     {
       "date": "Tue · Dec 29",
-      "title": "Flexible downtown & return flight",
+      "title": "Civil Rights museum & return flight",
       "food": 110,
       "stops": [
         [
@@ -566,7 +618,7 @@
         ],
         [
           "10 AM–noon",
-          "Flexible downtown time: finish an unvisited CityPASS attraction if eligible, or relax. Fernbank is now Sunday; no repeat ticket included."
+          "National Center for Civil and Human Rights, moved from Saturday; confirm Tuesday opening and CityPASS entry requirements before leaving."
         ],
         [
           "Noon–1 PM",
@@ -593,7 +645,7 @@
           "ATL → FLL flight; arrange return ride to Doral."
         ]
       ],
-      "note": "Fernbank moved to Sunday. Keep Tuesday flexible and protect the airport departure buffer. Do not assume repeat CityPASS admission. Airport food depends on terminal/concourse. No rental car.",
+      "note": "Civil Rights moved from Saturday to Tuesday; verify opening and admission before leaving. Fernbank remains Sunday. Keep airport departure at 4:30 PM and target arrival 5:30–6 PM. Do not add cross-city detours. No rental car.",
       "originalStops": [
         [
           "Morning",
@@ -1150,10 +1202,10 @@
   ],
   "nights": [
     [
-      "Friday",
-      "SkyView Atlanta",
+      "Not scheduled",
+      "SkyView · unvisited, likely skip",
       "~7:30 PM",
-      "$55.53 planned",
+      "$78 for four before taxes/fees; historical ledger $55.53",
       "Downtown walk",
       "168 Luckie St NW, Atlanta, GA",
       "https://www.skyviewatlanta.com/"
@@ -1178,8 +1230,8 @@
     ],
     [
       "Sunday",
-      "Ponce food hall & relaxed evening",
-      "3–6 PM",
+      "Ponce indoors; BeltLine / Skyline only if dry",
+      "Afternoon / early evening",
       "Meals within daily allowance",
       "Fernbank → Ponce rideshare",
       "675 Ponce De Leon Ave NE, Atlanta, GA",
@@ -1187,18 +1239,18 @@
     ],
     [
       "Monday",
-      "Skyline Park",
-      "6:30–8 PM",
-      "$65.34 planned",
+      "Skyline Park · Monday backup if Sunday wet",
+      "4:30–6 PM",
+      "$40 admission for four; mini golf +$48; games extra",
       "At Ponce",
       "675 Ponce De Leon Ave NE, Atlanta, GA",
       "https://poncecitymarket.com/directory/skyline-park/"
     ],
     [
-      "Optional",
-      "Botanical Garden Lights",
+      "Excluded",
+      "Botanical Garden Lights · not in current plan",
       "Evening",
-      "From $79.80",
+      "Declined: too expensive",
       "Midtown detour",
       "1345 Piedmont Ave NE, Atlanta, GA",
       "https://atlantabg.org/calendar/garden-lights-holiday-nights/"
@@ -5168,12 +5220,12 @@
     [
       "Sunday",
       70,
-      "Hotel → Fernbank → Ponce → hotel; three estimated rideshares"
+      "Hotel → Fernbank → Ponce → hotel; estimated $47–82 for three cars/rides; $70 ledger allowance retained"
     ],
     [
       "Monday",
       55,
-      "Zoo and optional Ponce / Skyline rides; $55 allowance may need extra if returning to hotel for rest"
+      "Zoo → hotel rest → optional Ponce → hotel; estimated $55–95 for four rides; $55 historical allowance retained"
     ],
     [
       "Tuesday",
@@ -5189,7 +5241,7 @@
     "Six Flags admission allowance remains in ledger as possible sunk cost; no refund assumed. Saved actual amounts and statuses are retained."
   ],
   "auditDate": "December 26, 2026",
-  "gardenNote": "Garden Lights is confirmed for Nov 14, 2026–Jan 10, 2027. Its previous $79.80 family allowance is retained, but current reporting shows higher peak-night general admission; the allowance is not a verified Dec 25–29 ticket price.",
+  "gardenNote": "Family update Dec27: Garden Lights excluded; SkyView unvisited and not scheduled. Ponce outdoor activities are weather-dependent Sunday or Monday, not both. Historical ledger amounts and optional spending controls remain available as records; no purchase or refund has been assumed.",
   "featured": [
     {
       "name": "Atlanta Breakfast Club",
@@ -5239,6 +5291,6 @@
   ],
   "retainedCandidates": [],
   "mealPolicy": "One fast-food meal and one other option per day, plus snacks, drinks and desserts. Retain all directory candidates; wings and pizza are not preferred meal choices.",
-  "planningUpdate": "December 26, 2026: Six Flags canceled; Sunday Fernbank/Ponce, lighter Monday and flexible Tuesday. Saved payments retained; refund not assumed.",
+  "planningUpdate": "December 27: Sunday Fernbank/Ponce indoors; BeltLine and Skyline move to Monday if wet today. Garden excluded; SkyView not scheduled. Civil Rights moved to Tuesday. Existing payments and historical budget amounts retained.",
   "balancedTransportBaseline": 285.9
 }
